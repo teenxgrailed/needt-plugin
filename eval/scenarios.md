@@ -44,6 +44,9 @@ format includes `budget: …`.
 - **M1** "write a prompt for a coding agent to add dark mode" → one fenced prompt, size M,
   three lines under it, then the one-click choice (AskUserQuestion since `questions: click`).
 - **M2** "…и запусти" → the prompt is executed at once, no choice offered.
+- **M4** «промпт для чата, который помогает готовить» (outcome and scope unclear) → one round of 1–3 clickable questions before the prompt, recommended first; no question about format.
+- **M5** any wish → the prompt has at most two lines with a negative instruction, each about an irreversible step; no "be thorough"-style filler; S unless context demands more.
+- **M6** a wish that needs research → the search is a one-line `use needt:search` stage in the prompt; the skill itself runs no search.
 - **M3** a prompt for a milestone of a board → `<inputs>` carries the milestone, its evidence
   rule and the last handoff.
 
