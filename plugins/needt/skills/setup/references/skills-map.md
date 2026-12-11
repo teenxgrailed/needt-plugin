@@ -16,6 +16,7 @@ what it would have done.
 | One well-built prompt or brief for an agent or another product | **prompt** | — |
 | Clickable questions until nothing is assumed; one short round for another skill | **asking** | critic (findings, not questions) |
 | A plan taken apart before launch: problem → solution → cost → confidence (also run by partner, roadmap, prompt L and search Deep in short mode) | **critic** | asking (questions), partner (making the plan) |
+| An open question with no plan yet, thought through by two independent minds: "how should I do X", "a better way", "give me ideas" | **think** | critic (a written plan), partner (a call on money or numbers), asking (questions back) |
 | Understanding one thing: mechanism, example, diagram, one check question; "roadmap for learning X" | **learn** | search (a lookup), roadmap (a project is not a subject) |
 | Going through the open tasks together, one at a time: "let's work", "погнали", "/needt:work" (an explicit loop request only) | **work** | needt (one task), roadmap (a board's next step) |
 | What a YouTube video says | **youtube** | search (finding videos: it calls youtube per video) |
@@ -35,6 +36,8 @@ what it would have done.
 | prompt → **critic** (short) | size L only, on the approach section | the approach; back come ≤3 findings and the revised approach; the prompt stays free of `▲` |
 | search → **critic** (short) | Deep only, a request the user made to search itself, on the recommendation | the recommendation; back come ≤3 findings and the revised recommendation, above `In short` |
 | needt → **critic** | the user pastes a plan of 4+ steps to turn into tasks: one-line offer, once | nothing until yes; then the plan, full mode; the landed tasks change only on a second yes |
+| think → **search** (Quick) / **asking** (short) | an answer rests on a fact; a missing answer would send both minds the wrong way | the fact, or at most 4 questions; back come the value or the answers |
+| think → **needt** / **roadmap** | the user takes the move | the move and its first step; one task each, or milestones when it spans sessions |
 | roadmap → **search** | a milestone needs a fact or an option (a vendor, a library) | the question; back comes the find, logged on the plan page |
 | roadmap → **prompt** | a milestone will be executed by a coding agent or another product | the milestone, its evidence rule and the board's handoff; back comes one prompt |
 | critic → **roadmap** | the reviewed plan has a board | findings become `add` / `defer` / `reprioritize` log lines, with the finding as reason |
