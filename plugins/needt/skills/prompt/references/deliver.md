@@ -4,8 +4,8 @@ Read when delivering (SKILL.md §7).
 
 0. L size, critic ran: its block (heading, findings) comes first and is outside the line limits below.
 1. The prompt in one fenced code block, ready to paste.
-2. Under it, at most three lines: size picked and why, the assumptions made, the one thing
-   worth changing if the user disagrees. A user's own L prompt improved: critic's findings are
+2. Under it, at most three lines: size picked and why, the assumptions made, and the
+   better route from SKILL.md §3 if there is one. A user's own L prompt improved: critic's findings are
    the approach changes; list only other changes here (2 at most).
 3. If the user said to run it (`и запусти`, `go`, `выполни`), execute it in this chat right
    after delivering — no button.
@@ -15,8 +15,8 @@ Read when delivering (SKILL.md §7).
      "Use this prompt now?" / "Запустить этот промт?". Options, recommended first:
      **Use prompt (Recommended)** — "Runs it here, in this chat"; **Change something** —
      "Tell me what to adjust, I rewrite it"; **Copy only** — "I'll paste it elsewhere".
-     Translate labels to the user's language. When the prompt is for another product
-     (ChatGPT, Gemini, a coding agent elsewhere), make **Copy only** the recommended first
+     Translate labels to the user's language. When the executor is anything but this chat
+     (a new chat, another agent or session, ChatGPT, Gemini), make **Copy only** the recommended first
      option and keep **Use prompt** second.
    - `questions: text` and `widgets: yes`: the same three choices as one small widget with
      three buttons — **Use prompt**, **Change something**, **Copy only**, recommended first by

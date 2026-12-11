@@ -22,6 +22,8 @@ system"), checked 2026-10-27.
   request at the end.
 - **Delegation briefs** need: objective, output format, tools and sources to use, and clear
   boundaries — otherwise agents duplicate work or leave gaps.
+- **Positive over bans.** A ban names the unwanted behavior and makes it more likely; write
+  the wanted behavior instead. Capital MUST/NEVER makes current models overreact.
 - **Effort budgets.** Tell an agent how much work the task deserves (a quick check vs. a deep
   run) — models tend to over- or under-invest without it.
 
@@ -62,7 +64,7 @@ Approach: first split the drop into traffic × conversion × average order value
 which factor fell. Then look for the cause of that factor only. Use needt:partner to check
 the economics of the proposed step.
 
-Constraints: change nothing in the store or the ads — analysis and recommendation only.
+Scope: analysis and a recommendation; the store and the ads stay as they are.
 Output: 5–10 lines in chat, numbers from the calculation, not eyeballed.
 ```
 
@@ -93,9 +95,9 @@ The chosen direction and why. Ideas to include. Options to weigh, if any.
 4. Verify — …
 </stages>
 
-<constraints>
-Keep: … Out of scope: … Needs the user's permission: sending, paying, publishing, deleting.
-</constraints>
+<limits>
+Only irreversible steps, written as the wanted behavior: "show me the draft before sending".
+</limits>
 
 <output>
 Format, length, language, destination.
