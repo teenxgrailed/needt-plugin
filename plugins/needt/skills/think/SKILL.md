@@ -46,15 +46,22 @@ targeted looks):
 - **The goal** — what must be true when this is solved, in one sentence, with a number when
   one fits. This is the outcome the user wants, stripped of the way they proposed to get it.
 - **The user's own idea**, if they gave one, kept apart from the goal.
-- **The constraints that are real** — money, time, tools, what was already tried, what they
-  have said they like or will never do (the memory setup loaded).
+- **The constraints**, each marked `real` (the user said it, or it is a fact: a date, a
+  budget, a rule) or `assumed` (implied by the way they framed it). Only an assumed one may be
+  dropped by a mind.
+- **The assets** — what the user already has that any route could use: an audience, users,
+  a product, money, skills. Written neutrally, without the route the user proposed.
+- **The user's own numbers the answer turns on** — a price, a user count, a conversion, a
+  balance. Read them from the connected tools (Needt, the project, analytics) before briefing.
+  One that cannot be read is asked once through asking, or goes into both briefs labelled as
+  an assumption and is named as such in the reply.
 - **What a great answer changes** — the decision or action this feeds.
 
 ## 2. Pick the depth
 
 | Depth | When | How | Output |
 |---|---|---|---|
-| **Quick** | a question with one sitting's stakes; `budget: pro`, `unknown`, `other`, or `agents: no` | both passes inline, in order: the goal-only pass first, written down before the user's idea is read again | the answer block, short |
+| **Quick** | a question settled in one sitting and easy to undo; `budget: pro`, `unknown`, `other`, or `agents: no` | both passes inline, in order: the goal-only pass first, written down before the user's idea is read again | the answer block, short |
 | **Normal** | a real choice, several workable routes; `budget: max`, `team`, `ultra` | two sub-agents in parallel (§3) | the full answer block |
 | **Deep** | the user asks for it, or being wrong is expensive and hard to undo | three sub-agents, then one cross-review round (§4) | the full answer block plus the route table |
 
@@ -63,38 +70,48 @@ Say the depth in the first line of the reply, after the `Needt ·` line when tha
 more of the plan's usage, then run it. The budget profile in
 [delegation](../setup/references/delegation.md) decides how many sub-agents exist; a depth the
 profile does not allow is offered in one line ("this deserves a Deep run — go?") and Quick
-runs meanwhile.
+runs meanwhile. Between Quick and Normal, the profile decides: Normal when it allows sub-agents.
+The `Think ·` line is printed on every run; the `Needt ·` line only when setup ran in this reply.
 
 ## 3. Two minds
 
 Independence comes from what each mind is given. Each gets a brief written for it and sees
 only that brief; neither sees the other's answer.
 
-- **The worker** gets the question, the user's idea, the constraints and the context. Its
-  task: the best answer to this question as asked, with the reasoning, the strongest
-  objection to its own answer, and what it would do first.
-- **The outsider** gets only the goal and the constraints. The user's idea and wording are
-  left out of its brief. Its task: reach the goal from zero, name two or three different
-  routes including one that drops an assumed constraint, pick one, and say what would make
-  the pick wrong.
+- **The worker** gets the question, the user's idea, the constraints, the assets and the
+  context. Its task: the best answer to the question, testing whether the user's idea is the
+  best route and saying plainly when it is not.
+- **The outsider** gets the goal, the constraints and the assets. The user's idea, their
+  wording and the channel or method they named are left out of its brief. Its task: reach the
+  goal from zero, name two or three different routes including one that drops an `assumed`
+  constraint, and pick one.
 - **The third mind (Deep)** gets the goal and one instruction: find how people who have
   already solved this did it, and what they wish they had done sooner. It works from sources.
 
 Model: the thinking minds run on the model this conversation runs on, because the value is in
-judgment. Sonnet runs only the fact lookups a mind asks for. When the host offers a stronger
-model than the session's and the profile is `ultra`, one mind may run on it; name the model
-in the `Think ·` line.
+judgment; this is the one exception to delegation's Sonnet default. When the host offers a
+stronger model than the session's and the profile is `ultra`, one mind may run on it; name
+the model in the `Think ·` line.
+
+Each mind does its own fact lookups, at most 5, only for a number its pick rests on. A lookup
+tool that fails is reported in the gap report and the mind goes on with a labelled assumption.
 
 Each brief follows the brief rules in [delegation](../setup/references/delegation.md) and asks
-for the same return shape: the pick in one sentence, the reasoning in at most ten lines, the
-other routes one line each, the strongest objection, confidence with what it rests on.
+for the same return shape: the pick in one sentence; the reasoning in at most ten lines; the
+other routes one line each; the strongest objection; what would make the pick wrong; the first
+step; confidence with what it rests on; a gap report (what could not be verified, each looked-up
+number with its link and date).
 
 ## 4. Weigh them
 
 The synthesis stays in this conversation.
 
 - Where the minds agree, check that they agree for different reasons. Agreement that traces
-  to the same assumption counts once.
+  to the same assumption counts once; agreement on a number both were handed in the brief
+  counts as none, and that number is named in the reply as unverified.
+- Spot-check the one or two claims the pick rests on (a price, a rate, a rule) with a lookup
+  of your own before the reply; a number that fails the check changes the reasoning, and the
+  reply says so.
 - Where they disagree, find the fact or the preference that decides it. A fact is looked up
   (search Quick). A preference is settled from the user's memory, or becomes the one open
   decision.
@@ -120,6 +137,12 @@ In the user's language, in this order:
 6. **First step** — the smallest action that starts it, done at once when it is reversible
    and the user asked for action.
 
+7. **Not verified** — one line, only when something the pick rests on is an assumption or
+   came from a mind unchecked.
+
+Length: Quick up to 12 lines, Normal up to 30, Deep up to 45 plus the table. One objection and
+one overturning fact are the limit; more than that is hedging.
+
 Deep adds a table of the routes considered: route, what it wins on, what it costs.
 Markers translate into the user's language when the reply is not in English.
 
@@ -141,7 +164,9 @@ the move and the reasoning stay text above the widget. Quick and Normal stay tex
 
 ## Failing behaviors
 
-Two minds given the same brief; the outsider told the user's idea; an answer that lists
+Two minds given the same brief; the outsider told the user's idea; a number the user's own
+tools hold replaced by a guess; both minds handed one assumption and their agreement reported
+as proof; an answer that lists
 options and leaves the choice to the user; agreement reported as proof when both minds leaned
 on one assumption; the disagreement smoothed away; hedging in place of a pick; a Deep run
 without the cost line; sub-agents on a profile that allows none; a fact from memory where a
