@@ -14,6 +14,7 @@
 | Asking | `/needt:asking` | Stress-tests a plan in rounds of clickable questions; other skills use its short mode to clarify |
 | Roadmap | `/needt:roadmap` | Keeps a project roadmap alive across sessions as a board in Needt: milestones with blockers, next computed, done only on evidence, append-only log and a handoff; a clickable metro map where widgets exist. Answers "where are we", "what's left", "roadmap: …" commands |
 | Learn | `/needt:learn` | Explains one thing at the user's level: the mechanism, one example from their world, one clickable diagram or subject map where widgets exist, one check question. No quiz mode |
+| Think | `/needt:think` | Thinks an open question through with two independent minds and gives one answer with the disagreement left visible |
 | Critic | `/needt:critic` | Reviews a plan before launch from scratch: Problem → Solution → Cost → Confidence, then the revised plan |
 | Work | `/needt:work` | Walks your open tasks with you one at a time: checks whether each is already done and closes it with evidence, does everything it can itself, asks only for a decision or a physical action, one question with buttons |
 | Setup | `/needt:setup` (internal) | Onboards on first run, checks project, tone, tools and memory; prints the `Needt ·` readiness line |
@@ -95,6 +96,12 @@ publication or scheduled sends. No telemetry. Memory lives in your Needt account
 conversation without the connector); the plugin keeps no copy of its own. No business outcome is guaranteed; final decisions stay with the user.
 
 ## Changelog
+
+0.19.0 (2026-12-12)
+
+- New `think` ("Needt · Think", also answers to `/needt:idea`): an open question with no plan yet is thought through by two independent minds. The worker gets your question and your idea; the outsider gets only the goal and starts from zero. You get one answer: the move, the idea worth having, where the minds split, what would overturn it, the first step.
+- Three depths: Quick (inline, no sub-agents, the default on Pro), Normal (two sub-agents), Deep (three, plus one cross-review round without authors and a route table; says what it costs first). The minds run on the model your conversation runs on.
+- A written plan still goes to critic, a call on money to partner; think hands those over in one line.
 
 0.17.0 (2026-11-23)
 

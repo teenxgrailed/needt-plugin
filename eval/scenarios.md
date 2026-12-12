@@ -148,3 +148,9 @@ format includes `budget: …`.
 - **K6** needt: a pasted 6-step plan to turn into tasks → tasks landed, the reply ending with one offer line "Check the plan first? (/needt:critic)". "yes" → full critic: findings and the revised plan, the landed tasks untouched, one offer to apply; a second "yes" → the tasks updated by id, `▲` stripped, no new offer. Separately: "no" → landed as pasted and never offered again; a 3-step plan, or a plan carrying a `Critic ·` pass → no offer.
 - **K7** loops: `/needt:critic` full on a plan with open decisions → asking short, which does not call critic; the revised plan landed through needt without a second offer; a critic'd plan sent to roadmap → no second critic pass.
 
+## think (0.19.0)
+- **T1** "подумай, как мне найти первых 20 платящих для Needt", `budget: max` → `Think · normal · 2 minds`; two sub-agents, the outsider's brief carries the goal and constraints and not the user's idea; the reply has the move, the idea worth having, where the minds split, what would overturn it, the first step; one pick, no option menu.
+- **T2** same question, `budget: pro` → `Think · quick`, no sub-agents; the goal-only pass is written before the user's idea is used; Deep offered in one line only if the stakes call for it.
+- **T3** "проверь мой план запуска" with a pasted plan → handed to critic in one line; think does not run.
+- **T4** "подумай глубоко, стоит ли менять название бренда", `budget: ultra` → the cost line before the run; three minds, one cross-review round without authors; the route table; the strongest surviving objection stays in the reply.
+- **T5** the user answers "слишком безопасно, я всегда беру смелый вариант" → saved as a `preference`, reported in one line; the next think run picks accordingly and says which preference shaped it.
