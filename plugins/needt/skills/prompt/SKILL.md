@@ -23,6 +23,7 @@ Who owns what and what travels between skills: [skills map](../setup/references/
 - [critic](../critic/SKILL.md) — **L size only**: short mode on the approach section (§5). Not for S or M,
   not when prompt runs as a step of another skill, not twice on one approach.
 - [asking](../asking/SKILL.md) — the round of 1–3 questions in §2.
+- [idea](../idea/SKILL.md) — short mode, L only, when the wish names a goal but no approach.
 - [search](../search/SKILL.md) — a stage inside the prompt, run by the executor.
 - [needt](../needt/SKILL.md) — finished work lands in Needt as tasks.
 

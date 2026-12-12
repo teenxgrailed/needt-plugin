@@ -4,12 +4,12 @@
 
 # Needt Plugin
 
-**Eleven skills that make your AI sharper, three of them running your day inside Needt.**
+**Twelve skills that make your AI sharper, three of them running your day inside Needt.**
 
-A business partner, a researcher, a prompt builder, a grill-me, a plan critic, a second mind for open questions, a project roadmap, an explainer and a YouTube reader, free.
+A business partner, a researcher, a prompt builder, a grill-me, a plan critic, a second mind for open questions, an idea generator, a project roadmap, an explainer and a YouTube reader, free.
 Plus `/needt`, which gives your AI your whole planner: tasks, calendar, habits, pages, mail and memory.
 
-[![Version](https://img.shields.io/badge/version-0.17.0-6E6AE8)](https://github.com/teenxgrailed/needt-plugin/releases)
+[![Version](https://img.shields.io/badge/version-0.20.0-6E6AE8)](https://github.com/teenxgrailed/needt-plugin/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-black)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-mcp.needt.app-6E6AE8)](https://needt.app/resources/mcp/)
 [![Works with](https://img.shields.io/badge/works%20with-Claude%20·%20Claude%20Code%20·%20Codex-black)](#install)
@@ -61,6 +61,7 @@ Then start a new chat and just talk — *"what's on today?"*, *"help me think ab
 | **`/needt:prompt`** | A rough wish becomes one prompt of the right size, with stages that use the other skills — then one click: **Use prompt**, **Change something** or **Copy only**. | Free |
 | **`/needt:asking`** | Grill-me: clickable questions in rounds until nothing is assumed. A short mode the other skills use to clarify. | Free |
 | **`/needt:think`** | Thinks an open question through with two independent minds, one from the bare goal, and gives one answer: the move, the idea worth having, where they split, what would overturn it. | Free |
+| **`/needt:idea`** | Invents the alternative: states your goal in one line, builds 3–5 genuinely different routes from zero without reading your plan, picks the one that fits you and tries to break it, then says what of your plan to keep. Saves the pick to Needt only when you choose. | Free |
 | **`/needt:critic`** | Takes a plan apart before launch, gently: every finding is **problem → solution → cost → confidence**, then the fixed plan in full. | Free |
 | **`/needt:roadmap`** | A project roadmap that survives sessions: milestones as tasks in Needt with blockers, *next* computed, *done* only on evidence (a merged PR, a file, your word), an append-only log and a handoff for the next session. In Claude Desktop it is a clickable metro map; *"where are we"*, *"what's left"*, *"handoff"* all land here. | **Pro** |
 | **`/needt:learn`** | Explains one thing so it sticks: the mechanism at your level, an example from your own world, a clickable diagram or a map of the subject with what you have already passed, and one check question. No quiz loop. | Free |
