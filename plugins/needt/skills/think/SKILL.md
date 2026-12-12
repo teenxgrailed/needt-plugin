@@ -1,6 +1,6 @@
 ---
 name: think
-description: Thinks an open question through with two independent minds, one working the question and one starting from the bare goal, then gives one answer: the move, the idea worth having, where they split, what would overturn it. Use for "think it through", "how would you do this", "a better way", "give me ideas", "/needt:think", "/needt:idea", "подумай", "как лучше сделать", "накидай идей", "як краще зробити", "denk nach", "piénsalo", "réfléchis". Not for reviewing a finished plan (critic), a money call (partner), a lookup (search) or questions back (asking).
+description: Thinks an open question through with two independent minds, one working the question and one starting from the bare goal, then gives one answer: the move, the idea worth having, where they split, what would overturn it. Use for "think it through", "how would you do this", "a better way", "/needt:think", "подумай", "как лучше сделать", "як краще зробити", "denk nach", "piénsalo", "réfléchis". Not for several alternative routes (idea), reviewing a finished plan (critic), a money call (partner), a lookup (search) or questions back (asking).
 ---
 
 # Needt · Think
@@ -27,6 +27,7 @@ and say so in one line:
 | A fact, a price, "what exists for X" | [search](../search/SKILL.md) |
 | The user wants to be questioned until nothing is assumed | [asking](../asking/SKILL.md) |
 | A subject to understand | [learn](../learn/SKILL.md) |
+| Ideas: several other routes to a goal, "how else" | [idea](../idea/SKILL.md) |
 
 Think calls [search](../search/SKILL.md) in Quick mode for a fact an answer rests on,
 [youtube](../youtube/SKILL.md) for a link in the question, and [asking](../asking/SKILL.md)

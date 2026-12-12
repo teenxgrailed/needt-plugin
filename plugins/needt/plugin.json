@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "needt",
-  "version": "0.17.0",
-  "description": "Your Needt planner in every chat, plus partner, search, prompt, asking, critic, roadmap, learn, youtube and work skills, and memory that follows you.",
+  "version": "0.20.0",
+  "description": "Your Needt planner in every chat, plus partner, search, prompt, asking, critic, think, idea, roadmap, learn, youtube and work skills, and memory that follows you.",
   "author": {
     "name": "Needt"
   },
@@ -15,7 +15,8 @@
     "interview",
     "strategy",
     "learn",
-    "roadmap"
+    "roadmap",
+    "ideas"
   ],
   "extensions": {
     "com.openai": {

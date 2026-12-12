@@ -15,6 +15,7 @@ Read when the request is one of these intents and the one-line map in SKILL.md i
 | A note, a document, meeting notes, research to keep | `needt_create_page`, or `needt_append_page` to the page it belongs to; files via `needt_attach_file`. A Word, Excel, PowerPoint or PDF file the user asked for is made by their skill for that format ([user-skills](../../setup/references/user-skills.md)) and attached |
 | "Anything in my mail I need to do?" | read mail via `needt_list` / `needt_search` / `needt_get` → tasks from what needs action (see Mail below) |
 | Focus, blocking distractions | `needt_blocking_profile` to see profiles, `needt_blocking` to start or stop |
+| An idea picked in [idea](../../idea/SKILL.md), "save it for later", something optional to try | `needt_create_idea` (no date; notes hold the why and the first step); `needt_list_ideas` to find, `needt_take_idea` to start one as a task |
 | Look something up in Needt | `needt_search` → `needt_get` |
 | A YouTube link ("do this", "make tasks from it", "save the steps") | read it first with [youtube](../../youtube/SKILL.md) (its contract section), then the steps from the transcript → tasks per the [breakdown rules](breakdown.md), `[mm:ss]` and the link in the description |
 | "Remember…", "what do you know about me", "forget that" | see Memory in SKILL.md |

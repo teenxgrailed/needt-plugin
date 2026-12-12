@@ -61,6 +61,7 @@ Call these inline; the reply never says "now I'll run X" — it shows the result
 | Facts from outside: prices, fees, competitors | [search](../search/SKILL.md) |
 | Several open decisions only the user can make | [asking](../asking/SKILL.md), short mode |
 | A plan of more than 3 moves or with stakes, before it is handed over | [critic](../critic/SKILL.md), short mode |
+| Every option on the table is one mechanism (more posts, more platforms, the user's idea restated) — run before step 3 picks | [idea](../idea/SKILL.md), short mode |
 | An agent, a bot or another product will execute the work | [prompt](../prompt/SKILL.md) |
 | Tasks, events, pages, habits | [needt](../needt/SKILL.md) |
 | A full workflow the user already has a skill for | the user's installed skills per [user-skills](../setup/references/user-skills.md); hints in [references/marketing-skills.md](references/marketing-skills.md) |

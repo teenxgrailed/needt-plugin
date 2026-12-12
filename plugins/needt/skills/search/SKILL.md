@@ -26,6 +26,8 @@ Who owns what and what travels between skills: [skills map](../setup/references/
   back: from inside critic only Quick runs.
 - [roadmap](../roadmap/SKILL.md) — research done for a milestone of a board is logged on the plan
   page as the find, one line, and the milestone is named in the report's next step.
+- [idea](../idea/SKILL.md) — short mode when "how do I reach X" finds options that all share
+  one approach; never from inside idea.
 - [partner](../partner/SKILL.md) — a buy/no-buy or business call on what was found.
 - [needt](../needt/SKILL.md) — finished work lands in Needt as tasks.
 - Question is "is there a skill, plugin or tool for X": check the installed catalog first
