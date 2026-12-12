@@ -15,6 +15,7 @@
 | Roadmap | `/needt:roadmap` | Keeps a project roadmap alive across sessions as a board in Needt: milestones with blockers, next computed, done only on evidence, append-only log and a handoff; a clickable metro map where widgets exist. Answers "where are we", "what's left", "roadmap: …" commands |
 | Learn | `/needt:learn` | Explains one thing at the user's level: the mechanism, one example from their world, one clickable diagram or subject map where widgets exist, one check question. No quiz mode |
 | Think | `/needt:think` | Thinks an open question through with two independent minds and gives one answer with the disagreement left visible |
+| Idea | `/needt:idea` | From the bare goal: 3–5 different approaches from one mind, the best for you picked and attacked by a second, then what to keep from your current plan; saved as a Needt idea only after you pick |
 | Critic | `/needt:critic` | Reviews a plan before launch from scratch: Problem → Solution → Cost → Confidence, then the revised plan |
 | Work | `/needt:work` | Walks your open tasks with you one at a time: checks whether each is already done and closes it with evidence, does everything it can itself, asks only for a decision or a physical action, one question with buttons |
 | Setup | `/needt:setup` (internal) | Onboards on first run, checks project, tone, tools and memory; prints the `Needt ·` readiness line |
@@ -96,6 +97,13 @@ publication or scheduled sends. No telemetry. Memory lives in your Needt account
 conversation without the connector); the plugin keeps no copy of its own. No business outcome is guaranteed; final decisions stay with the user.
 
 ## Changelog
+
+0.20.0 (2026-12-12)
+
+- New `idea` ("Needt · Idea"): invents the alternative where critic reviews the plan. The goal comes first in one line; a Generator builds 3–5 approaches that differ in mechanism (one non-obvious) without seeing your plan; a Breaker, holding your constraints and memory, tries to break each one for you and picks. Only then is your plan compared: what to keep. Inline on Pro, two sub-agents on Max and up.
+- Nothing lands before you pick; the pick is saved with `needt_create_idea` (first step as a task on "start now", a board when it spans sessions).
+- `/needt:idea`, "give me ideas" and "накидай идей" move from think to idea; think keeps one-answer questions. Partner, search and prompt (L) call idea in a short mode when every option on the table shares one approach.
+- All four manifests now carry the same version (two were left at 0.17.0).
 
 0.19.0 (2026-12-12)
 
