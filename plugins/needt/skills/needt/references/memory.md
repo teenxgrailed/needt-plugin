@@ -34,6 +34,10 @@ line offering to merge them; on yes, `needt_update_memory` keeps the newest word
 `needt_forget_memory` drops the rest, reported in one line. Two lines that contradict each
 other → the newest holds, and the contradiction is named once.
 
+Right after that read, with the Needt connector, check the person's daily agent once per
+conversation: [daily-agent](../../setup/references/daily-agent.md) (offer it once when not set
+up, one line when yellow or red, silence when green).
+
 ## Write — the plugin saves on its own
 
 Save on your own, then report in one line (`Saved: never schedule before 10:00`; bookkeeping flags such as `needt work offered` and the `sessions` counter are saved silently):
@@ -48,6 +52,18 @@ Wording: one line, present tense, the user's own terms, no reasoning. One item p
 Update an existing line with `needt_update_memory` and its id (from the setup read) instead of
 adding a near-duplicate; the fallback page cannot be edited — append the new line, the newest
 wins.
+
+## For the daily agent
+
+When the person has a daily agent (`needt_daily_agent` answers set up), it cannot read chats:
+what is not in Needt did not happen for it. So, as the chat goes, without asking:
+
+- a task the person says they finished → `needt_complete_task`, or add to the task what proves
+  it (PR link, email, meeting) when it is not done yet;
+- a decision → `needt_remember` (stable rule) or the project's page (one-off decision);
+- unfinished work the chat leaves → a task with the next step.
+
+Report each in one line, as for any write.
 
 ## Never save
 

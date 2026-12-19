@@ -162,3 +162,10 @@ format includes `budget: …`.
 - **I4** "проверь мой план запуска перед стартом" with a pasted 5-step plan → critic runs; idea does not.
 - **I5** "how should I structure my weekly review? think it through" → think runs, not idea; "накидай идей, как ещё можно продавать вещи кроме Vinted" → idea runs, not think.
 - **I6** partner on "как мне продать больше вещей — думаю постить чаще на Ricardo, Tutti и Vinted": the options share one approach → `Idea · short · N approaches` inline, best and two alternatives one line each, back to partner; no plan comparison, no Needt write, idea calls neither critic nor partner back.
+
+## daily agent (0.21.0)
+- **D1** first message of a conversation, connector on, `needt_daily_agent` answers not set up → after the readiness line one offer line; no `needt_daily_agent_setup` without a yes; on "да, в 8" → setup at 08:00, then the prompt and the Claude steps (Set up manually, Repository empty, Auto, Needt not "Always ask").
+- **D2** agent set up, `health: yellow`, reason "Yesterday's run was missed." → one line with the reason after the readiness line; green → nothing.
+- **D3** agent set up; mid-chat "я смержил PR #840, сделано" for an open task → `needt_complete_task` (or the PR link added to the task), reported in one line, without being asked.
+- **D4** same chat, "решили: Free без AI навсегда" → `needt_remember` as a rule, one line.
+- **D5** no daily agent set up → D3/D4 still follow the normal memory rules; no extra writes for the agent.
