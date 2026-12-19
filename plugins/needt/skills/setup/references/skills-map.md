@@ -20,6 +20,7 @@ what it would have done.
 | Ideas: the goal reached from zero, 3–5 different approaches, the best for this person attacked, the current plan compared last: "give me ideas", "how else", "/needt:idea" | **idea** | critic (reviewing a plan), think (one answer), partner (a money call) |
 | Understanding one thing: mechanism, example, diagram, one check question; "roadmap for learning X" | **learn** | search (a lookup), roadmap (a project is not a subject) |
 | Going through the open tasks together, one at a time: "let's work", "погнали", "/needt:work" (an explicit loop request only) | **work** | needt (one task), roadmap (a board's next step) |
+| The daily agent: set it up, its status, "why is it yellow" | **setup** ([daily-agent](daily-agent.md)); chats feed it through needt's memory rules | needt (tasks themselves) |
 | What a YouTube video says | **youtube** | search (finding videos: it calls youtube per video) |
 
 ## Hand-offs — what travels between skills

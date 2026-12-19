@@ -98,6 +98,12 @@ conversation without the connector); the plugin keeps no copy of its own. No bus
 
 ## Changelog
 
+0.21.0 (2026-12-19)
+
+- Daily agent: the person's own AI visits Needt once a day as a scheduled task and leaves a run report; Needt shows its health. Setup offers it once, says one line when it turns yellow or red, and stays silent when green.
+- The agent cannot read your chats, so every chat now writes what matters into Needt as it happens: finished work closed (or the proof added to the task), decisions to memory or the project page, unfinished work as a task with its next step.
+- The agent closes tasks only on evidence (a note, a merged PR, a sent email, a meeting that took place); the rest comes back as "to confirm".
+
 0.20.0 (2026-12-12)
 
 - New `idea` ("Needt · Idea"): invents the alternative where critic reviews the plan. The goal comes first in one line; a Generator builds 3–5 approaches that differ in mechanism (one non-obvious) without seeing your plan; a Breaker, holding your constraints and memory, tries to break each one for you and picks. Only then is your plan compared: what to keep. Inline on Pro, two sub-agents on Max and up.
