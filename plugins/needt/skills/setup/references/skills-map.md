@@ -14,7 +14,7 @@ what it would have done.
 | A business or project decision, "what should I do" with no task list, money, a plan for the week | **partner** | critic (reviewing one), search (facts only) |
 | Facts, options, "what's out there", "how do people do X", a price, a version | **search** | partner (the verdict), learn (an explanation) |
 | One well-built prompt or brief for an agent or another product | **prompt** | — |
-| Clickable questions until nothing is assumed; one short round for another skill | **asking** | critic (findings, not questions) |
+| Finishes a half-written thought, then clickable questions with an idea option each and the plan's hole last; one short round for another skill | **asking** | critic (findings, not questions) |
 | A plan taken apart before launch: problem → solution → cost → confidence (also run by partner, roadmap, prompt L and search Deep in short mode) | **critic** | asking (questions), partner (making the plan) |
 | An open question with no plan yet, thought through by two independent minds: "how should I do X", "a better way" | **think** | idea (several routes), critic (a written plan), partner (a call on money or numbers), asking (questions back) |
 | Ideas: the goal reached from zero, 3–5 different approaches, the best for this person attacked, the current plan compared last: "give me ideas", "how else", "/needt:idea" | **idea** | critic (reviewing a plan), think (one answer), partner (a money call) |
