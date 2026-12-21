@@ -22,7 +22,8 @@ Read on the first call, when no board exists (SKILL.md §2).
    holding the milestone table (`# · milestone · task id · after · status` — the ids are how a
    chat without an open folder finds the tasks) and a `## Log` heading.
 3. One `needt_create_task` per milestone: `projectId`, `autoSchedule: false` (a milestone is
-   not a calendar block), `dependsOnId` = the id of the milestone it waits on (one allowed;
+   not a calendar block), `milestone: true` and `roadmapOrder: <index>` (0 for the first, then
+   1, 2 … in board order), `dependsOnId` = the id of the milestone it waits on (one allowed;
    further blockers go into the description as `blocked by: <titles>`), `originPageId` = the
    plan page. A goal is optional and Pro-only: `needt_create_goal` linked by `projectIds`,
    skipped silently when refused.
@@ -30,6 +31,11 @@ Read on the first call, when no board exists (SKILL.md §2).
    write `.needt/plan.json`.
 5. Report the board once (§6) and the first `Log` line: `- <date> · add · <n> milestones`, with
    ` · critic: <changed or dropped titles, a phrase each>` appended when critic changed the list.
+
+The Needt app shows the board as a Roadmap timeline (sidebar → Roadmap, or the project's Roadmap
+tab) only for tasks marked `milestone: true`, so never skip it. A board made before this existed
+shows "No stages yet" there: mark its milestones with `needt_update_task` (`milestone: true`,
+`roadmapOrder`), or the user taps "Make all stages" in the app.
 
 Re-running on a project that already has a board never creates a second one: §1 finds it.
 
