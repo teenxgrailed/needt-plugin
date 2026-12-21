@@ -61,8 +61,8 @@ project). The board is what Needt returns now, never the chat or memory.
 
 ## 2. Create — first call only
 
-3–9 outcome milestones, critic on them (short mode, applied on yes; create.md), then project, plan page, one task per milestone (`autoSchedule: false`,
-`dependsOnId`), `plan-page:` in the project description, `.needt/plan.json`, first log line.
+3–9 outcome milestones, critic on them (short mode, on yes), then project, plan page, one task per milestone (`autoSchedule: false`,
+`dependsOnId`, `milestone: true`, `roadmapOrder`), `plan-page:` in the project description, `.needt/plan.json`, first log line.
 Steps, with the critic step: [references/create.md](references/create.md) — read on the first call. Re-running on a
 project that already has a board never creates a second one: §1 finds it.
 
@@ -124,8 +124,8 @@ When the user says they are stopping, or asks for a handoff, append to the plan 
 - needs human: <decisions or inputs, or none>
 ```
 
-Written even when the state did not change; the next "where are we" quotes it. A Stop hook
-on Claude Code may only remind; the skill writes the entry itself.
+Written even when the state did not change; the next "where are we" quotes it. A Stop hook may
+only remind; the skill writes the entry.
 
 ## 8. Memory
 

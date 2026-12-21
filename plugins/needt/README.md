@@ -100,6 +100,8 @@ conversation without the connector); the plugin keeps no copy of its own. No bus
 
 Unreleased
 
+- roadmap: the milestone tasks of a new board are created with `milestone: true` and `roadmapOrder`, so the Needt app shows the board as a Roadmap timeline (stages in order, "where we are" from the last handoff, close a stage when its steps are done). Boards made earlier can be turned into stages with "Make all stages" in the app. Needs the Needt Roadmap (`project_roadmap`), which is on for the owner only for now.
+
 - asking: opens with 1–2 "I understood you as:" lines that finish a half-written thought; every question carries one " (idea)" option the user did not name; every round ends with the hole the model sees in the plan and ways to close it; the skill now offers itself on ideas, plans and trailing-off messages, not only on "grill me". Widget and text fallbacks moved to `skills/asking/references/fallbacks.md`.
 
 0.21.0 (2026-12-19)
