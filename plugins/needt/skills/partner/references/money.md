@@ -26,7 +26,7 @@ numbers, a downside case, a verdict (take / take if X / walk). An inline estimat
 
 ## Widget for a money verdict
 
-With `widgets: yes` (per [widgets](../../setup/references/widgets.md)): a money verdict is
+With `widgets: yes` (per [widgets](../../needt/references/widgets.md)): a money verdict is
 metric cards — the three numbers that decide it (margin or break-even, worst realistic case,
 the signal to watch). When scenarios are compared, add one chart. Numbers are computed before
 the widget, never inside it. Text keeps the verdict in one line above the widget.

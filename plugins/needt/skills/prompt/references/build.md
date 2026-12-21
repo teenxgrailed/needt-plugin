@@ -22,7 +22,7 @@ Read when writing an M or L prompt (SKILL.md §5). Examples: [structure.md](stru
   rules, so the prompt never restates them. For another product, one plain sentence that does
   the same job ([structure.md](structure.md), portable version).
 - **The user's own skills** — one line naming the skill as the catalog lists it, per
-  [user-skills](../../setup/references/user-skills.md).
+  [user-skills](../../needt/references/user-skills.md).
 - **Limits** — only for irreversible steps: sending, paying, publishing, deleting. Write the
   wanted behavior ("show me the draft before sending"), not a list of bans. Everything
   reversible the executor decides on its own.
@@ -32,7 +32,7 @@ Read when writing an M or L prompt (SKILL.md §5). Examples: [structure.md](stru
 ## L only
 
 - **Parallel work** — which stages are independent and may run as sub-agents, per
-  [delegation](../../setup/references/delegation.md).
+  [delegation](../../needt/references/delegation.md).
 - **Check** — how the executor verifies its result before handing it over.
 - **Critic on the approach** — before writing the rest, hand the approach to
   [critic](../../critic/SKILL.md) in short mode ([auto](../../critic/references/auto.md)). Its

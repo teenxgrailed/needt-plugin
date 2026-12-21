@@ -35,7 +35,7 @@ line offering to merge them; on yes, `needt_update_memory` keeps the newest word
 other → the newest holds, and the contradiction is named once.
 
 Right after that read, with the Needt connector, check the person's daily agent once per
-conversation: [daily-agent](../../setup/references/daily-agent.md) (offer it once when not set
+conversation: [daily-agent](daily-agent.md) (offer it once when not set
 up, one line when yellow or red, silence when green).
 
 ## Write — the plugin saves on its own

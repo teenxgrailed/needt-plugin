@@ -10,15 +10,11 @@
 | Partner | `/needt:partner` | Main skill #2: a partner in everything — plans, moves, ideas, decisions, money. Uses every other skill and every tool the host exposes, does the work instead of advising, lands it in Needt |
 | Prompt | `/needt:prompt` | Turns a rough wish into one prompt sized to the task, with ideas and Needt skill stages built in |
 | Search | `/needt:search` | Researcher that finds the non-obvious good option for your project — wide then narrow, mixed sources, verified, cited |
-| YouTube | `/needt:youtube` | Reads a video — metadata, chapters, timestamped transcript through a bundled `yt-dlp` script, Firecrawl as fallback — and answers from what it actually says. Fires on any YouTube link |
 | Asking | `/needt:asking` | Finishes your half-written thought, then clickable questions with one unasked-for idea each and the hole it sees in the plan; fires on ideas and trailing-off messages too |
-| Roadmap | `/needt:roadmap` | Keeps a project roadmap alive across sessions as a board in Needt: milestones with blockers, next computed, done only on evidence, append-only log and a handoff; a clickable metro map where widgets exist. Answers "where are we", "what's left", "roadmap: …" commands |
-| Learn | `/needt:learn` | Explains one thing at the user's level: the mechanism, one example from their world, one clickable diagram or subject map where widgets exist, one check question. No quiz mode |
-| Think | `/needt:think` | Thinks an open question through with two independent minds and gives one answer with the disagreement left visible |
-| Idea | `/needt:idea` | From the bare goal: 3–5 different approaches from one mind, the best for you picked and attacked by a second, then what to keep from your current plan; saved as a Needt idea only after you pick |
 | Critic | `/needt:critic` | Reviews a plan before launch from scratch: Problem → Solution → Cost → Confidence, then the revised plan |
-| Work | `/needt:work` | Walks your open tasks with you one at a time: checks whether each is already done and closes it with evidence, does everything it can itself, asks only for a decision or a physical action, one question with buttons |
-| Setup | `/needt:setup` (internal) | Onboards on first run, checks project, tone, tools and memory; prints the `Needt ·` readiness line |
+| Code | `/needt:code` | Work in a repo from request to proven result: build, fix, review, clean up, ship, and parallel agents, with ceremony sized to the risk |
+
+The rarer jobs are modes, each a reference file read only when needed: work, roadmap and setup in `needt`; think and ideas in `partner`; YouTube and explain in `search`.
 
 Every skill looks for the `Needt ·` readiness line in the conversation first (it is reprinted only after the plan or memory changes). If it is
 missing, the skill runs the short setup check, prints the line and continues the task in the
@@ -38,28 +34,27 @@ Setup reads memory once per conversation and shows the count as `memory: n` in t
 line. Rules: `skills/needt/references/memory.md`.
 
 **How the skills call each other.** One skill owns each kind of request and the others
-hand over to it in the same reply — a YouTube link goes to youtube, an unsure fact to search
-(Quick), a missing answer to asking (short), a sequence that spans sessions to roadmap, going
-through tasks together to work, a single task to needt. The table of owners and hand-offs: `skills/setup/references/skills-map.md`.
+hand over to it in the same reply — a YouTube link or an unsure fact goes to search, a missing answer to asking (short), tasks and
+roadmaps to needt, work in a repo to code. The table of owners and hand-offs: `skills/needt/references/skills-map.md`.
 
 **Your own skills.** Setup counts the other skills in the host catalog (`skills: n`), and
 every Needt skill hands the part they own to them — a deck to your pptx skill, a deploy to your
 runbook, a campaign to your marketing skill — matched by description, briefed from what is
-known, delivered in the Needt skill's voice. Rules: `skills/setup/references/user-skills.md`.
+known, delivered in the Needt skill's voice. Rules: `skills/needt/references/user-skills.md`.
 
 **Widgets.** Where the host renders chat widgets (Claude Desktop's `visualize` tool), the
 readiness line says `widgets: yes` and skills show what has a shape — today's list with Done
 buttons, option cards, money metrics, finding cards, a mechanism diagram — as a widget, with the
-same answer in text everywhere else. Rules: `skills/setup/references/widgets.md`.
+same answer in text everywhere else. Rules: `skills/needt/references/widgets.md`.
 
 **Sub-agents.** Skills run independent sweeps (searches, transcript reading, extraction) in
-parallel sub-agents on a cheaper model, following `skills/setup/references/delegation.md`.
+parallel sub-agents on a cheaper model, following `skills/needt/references/delegation.md`.
 The main model keeps synthesis and decisions.
 
 Skills call each other through relative links (`../search/SKILL.md`), so the package works
 wherever the host can read skill files. Marketing and Small Business are optional external
-plugins that Partner uses when present. No MCP servers, hooks, schedulers or agents are bundled; the only script is the youtube
-skill's transcript fetcher (Python standard library + `yt-dlp`).
+plugins that Partner uses when present. No MCP servers, hooks, schedulers or agents are bundled; the only script is the
+YouTube transcript fetcher in `search` (Python standard library + `yt-dlp`).
 
 **Required and optional tools.** The Needt connector is required for the main skill and for
 memory; without it they fall back to text in the chat. Everything else — web search, YouTube
@@ -81,7 +76,7 @@ claude --plugin-dir /absolute/path/to/needt
 ```
 
 First run: connect the Needt connector (Customize > Connectors), then say anything planner-like
-or run `/needt:setup`. Setup onboards once and records "set up" in memory so it does not repeat.
+or "set up Needt". Setup onboards once and records "set up" in memory so it does not repeat.
 
 ## ChatGPT and Codex
 
@@ -98,7 +93,12 @@ conversation without the connector); the plugin keeps no copy of its own. No bus
 
 ## Changelog
 
-Unreleased
+0.22.0 (2026-12-21)
+
+- New `code` (`/needt:code`): work in a repo from request to proven result. Ceremony sized to the risk (S / M / L); a bug is seen failing before it is fixed; the request and the code quality are reviewed separately; "merged", "deployed" and "live" each need their own proof; one writer per file and one heavy command at a time when several agents share a machine.
+- 13 skills became 7: needt, partner, search, critic, asking, prompt, code. The rest are modes read on demand: work, roadmap and setup in needt; think and ideas in partner; YouTube and explain in search. Hosts share one small budget for all skill descriptions, so fewer descriptions leave more room for yours.
+- **Changed commands:** `/needt:work`, `/needt:roadmap`, `/needt:setup`, `/needt:think`, `/needt:idea`, `/needt:youtube` and `/needt:learn` no longer exist. Say the same thing in words ("let's work", "where are we", a YouTube link), or name the parent skill.
+- Fixed: the prompt skill's description was not valid YAML.
 
 - roadmap: the milestone tasks of a new board are created with `milestone: true` and `roadmapOrder`, so the Needt app shows the board as a Roadmap timeline (stages in order, "where we are" from the last handoff, close a stage when its steps are done). Boards made earlier can be turned into stages with "Make all stages" in the app. Needs the Needt Roadmap (`project_roadmap`), which is on for the owner only for now.
 

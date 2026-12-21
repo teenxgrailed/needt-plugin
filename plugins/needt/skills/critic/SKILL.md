@@ -10,13 +10,13 @@ fixed, not a list of worries to work through alone.
 
 ## Setup check
 
-No line starting with `Needt ·` in this conversation yet → run [setup](../setup/SKILL.md), print its line first and continue the task in the same reply. Present → reuse it (the memory it loaded — a settled point in memory is not raised again).
+No line starting with `Needt ·` in this conversation yet → run [setup](../needt/references/setup.md), print its line, then continue. Present → reuse it (the memory it loaded — a settled point in memory is not raised again).
 
 ## Sister skills
 
-Who owns what and what travels between skills: [skills map](../setup/references/skills-map.md).
+Who owns what: [skills map](../needt/references/skills-map.md).
 
-- [roadmap](../roadmap/SKILL.md) — full mode looks for the plan's board first (roadmap §1) and
+- [roadmap](../needt/references/roadmap.md) — full mode looks for the plan's board first (roadmap §1) and
   critiques against its real state; findings go back as `add` / `defer` / `reprioritize` log
   lines with the finding as reason. A plan that spans sessions with no board → offer one once.
   Called by roadmap (short mode): no board read, no write, roadmap logs the findings itself.
@@ -24,7 +24,7 @@ Who owns what and what travels between skills: [skills map](../setup/references/
 - [search](../search/SKILL.md) — a fact that would change a finding.
 - [partner](../partner/SKILL.md) — when the user wants the plan remade, not reviewed.
 - [needt](../needt/SKILL.md) — the revised plan as tasks.
-- The user's own skills ([user-skills](../setup/references/user-skills.md)) — a plan in their
+- The user's own skills ([user-skills](../needt/references/user-skills.md)) — a plan in their
   domain is checked against their installed checklist or runbook, cited as a source.
 
 ## Auto-run and short mode
@@ -49,7 +49,7 @@ Then read the plan and compare. The gap between the fresh route and the plan is 
 findings come from: a step the fresh route did not need, a step it needed that the plan lacks,
 an order that differs.
 
-A plan that arrives as a YouTube link is read first through [youtube](../youtube/SKILL.md)
+A plan that arrives as a YouTube link is read first through [youtube](../search/references/youtube.md)
 (its contract section); the transcript is then the plan. Context comes from the conversation
 and the open project — one or two targeted looks, never a crawl. A fact that would change a finding (a platform rule, a competitor's price, a lead time)
 is looked up, never asked. More than a couple of calls → run per the budget profile (§6).
@@ -93,7 +93,7 @@ as work done, not as a judgment.
 4. **Open decisions:** one line, only when a solution needs the user's choice (two valid
    routes, a budget only they can set). If they want to settle them now, run
    [asking](../asking/SKILL.md) in short mode on exactly those.
-5. One line offering (write nothing before a yes) to land the revised plan: as a board through [roadmap](../roadmap/SKILL.md)
+5. One line offering (write nothing before a yes) to land the revised plan: as a board through [roadmap](../needt/references/roadmap.md)
    when it spans sessions, else as tasks through [needt](../needt/SKILL.md); a plan that already
    has a board gets its findings offered as log lines, written on `Accept`.
 
@@ -101,7 +101,7 @@ as work done, not as a judgment.
 
 A finding whose check needs more than the profile allows is raised at `guess` with one line:
 "deserves a Deep check — go?". Fact checks, competitor lookups and policy reads run per the
-budget profile in [delegation](../setup/references/delegation.md), inline or in Sonnet
+budget profile in [delegation](../needt/references/delegation.md), inline or in Sonnet
 sub-agents, in parallel where it allows; a policy check quotes the clause with its
 conditions. The judgment stays here. Spot-check the claim a finding rests on before `high`.
 
@@ -114,7 +114,7 @@ unless a new fact breaks them; then say so once, with the fact.
 
 ## Widgets
 
-Full mode only. With `widgets: yes` (per [widgets](../setup/references/widgets.md)) the
+Full mode only. With `widgets: yes` (per [widgets](../needt/references/widgets.md)) the
 findings are one card per finding, by impact: the title, then Problem, Solution, Cost and
 Confidence as four short rows, an `Accept fix N` button on each and one `Accept all`, sent
 through `sendPrompt`. The 2–3 line summary stays text above the widget; the Revised plan

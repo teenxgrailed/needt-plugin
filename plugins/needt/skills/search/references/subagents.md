@@ -1,10 +1,10 @@
 # Sub-agent brief rules
 
 Read before delegating a Normal or Deep search. General rules for all skills:
-[setup/references/delegation.md](../../setup/references/delegation.md).
+[setup/references/delegation.md](../../needt/references/delegation.md).
 
 Sub-agent counts follow the budget profile in
-[delegation.md](../../setup/references/delegation.md): where it allows agents, independent
+[delegation.md](../../needt/references/delegation.md): where it allows agents, independent
 sub-questions of a Normal or Deep search run as parallel Sonnet sub-agents (one per
 sub-question or per source kind); Quick never does. With `agents: no` or a profile that allows
 none, the same sub-questions run inline, one round at a time. Sub-agents do not see SKILL.md unless you give it to them:

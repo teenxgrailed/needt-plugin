@@ -1,6 +1,6 @@
 ---
 name: needt
-description: Works the user's Needt planner through the Needt connector (tasks, calendar, habits, pages, memory). Fires on its own when anything belongs in a planner. Triggers EN "add a task", "remind me", "what's today", "move it"; RU "добавь задачу", "напомни", "что сегодня", "перенеси"; UK "додай задачу", "нагадай", "що сьогодні", "перенеси"; DE "Aufgabe hinzufügen", "erinnere mich", "verschiebe", "erledigt"; ES "añade una tarea", "recuérdame", "pospón", "hecho"; FR "ajoute une tâche", "rappelle-moi", "reporte", "terminé"; "/needt:needt". Not for research, prompts, business, interviews or plan review.
+description: Works the user's Needt planner (tasks, calendar, habits, pages, memory), walks open tasks together, keeps a project roadmap alive across sessions, sets the Needt plugin up. Fires on its own when anything belongs in a planner. Use for "add a task", "remind me", "what's today", "move it", "let's work", "roadmap", "where are we", "what's left", "handoff", "what can you do", "добавь задачу", "напомни", "что сегодня", "погнали", "роадмап", "где мы", "у меня Max", "нагадай", "erinnere mich", "recuérdame", "rappelle-moi", "/needt:needt". Not for research, decisions, code or plan review.
 ---
 
 # Needt · Main
@@ -13,9 +13,20 @@ right here is a failure.
 **Fire only on a planner intent** — something to do, keep, move, finish, attend, track or see.
 "I did my taxes last year" is a story; "I need to do my taxes by Friday" is a task.
 
+## Modes
+
+One request, one mode. Read its file first; it holds the full rules.
+
+| The user wants | Mode |
+|---|---|
+| "let's work", "погнали", going through open tasks together | [work](references/work.md) |
+| "where are we / what's left / what's next on <project>", a roadmap, a handoff, "done <milestone>", a task whose `originPageId` is a `Plan ·` page | [roadmap](references/roadmap.md) — owns its project's milestone tasks |
+| "set up Needt", "what can you do", "my plan is Max", the daily agent | [setup](references/setup.md) |
+| Anything else in the planner | this file |
+
 ## Setup check
 
-No line starting with `Needt ·` in this conversation yet → run [setup](../setup/SKILL.md), print its line first and continue in the same reply. Present → reuse it (account, workspaces, memory count).
+No line starting with `Needt ·` in this conversation yet → run [setup](references/setup.md), print its line first and continue in the same reply. Present → reuse it (account, workspaces, memory count).
 
 ## Connector check
 
@@ -33,7 +44,7 @@ Full mapping, YouTube links, `needt_control` and the read-only mail rule (never 
 compose or send; offer a task "Reply to …"): [intents](references/intents.md) — read it for those.
 
 - Thing to do: `needt_search` first, then `needt_create_task` / `needt_update_task` / `needt_add_subtasks`
-- Plan or checklist: `needt_create_task` per outcome, `needt_create_page` for long text; [breakdown](references/breakdown.md) — read when turning a plan, research, prompt stages or a decision into tasks, and for how a title is written; a multi-session roadmap goes to [roadmap](../roadmap/SKILL.md)
+- Plan or checklist: `needt_create_task` per outcome, `needt_create_page` for long text; [breakdown](references/breakdown.md) — read when turning a plan, research, prompt stages or a decision into tasks, and for how a title is written; a multi-session roadmap: [roadmap](references/roadmap.md)
 - Today / next / this week: `needt_list`, `needt_schedule` (`run: false`)
 - Move or pin: `needt_reschedule`, `needt_update_task` · Done: `needt_complete_task`, `needt_complete_subtask`
 - Meeting: `needt_create_event`, `needt_mark_event_personal` · Non-work time: `needt_create_personal_time`, `needt_update_personal_time`
@@ -67,7 +78,7 @@ After acting, one compact line in the user's language (a table for three or more
 
 ## Offering the work loop
 
-After reading the day (`needt_list` / `needt_schedule`), offer [work](../work/SKILL.md) in one line — "Work through them together? (/needt:work)" — when all hold:
+After reading the day (`needt_list` / `needt_schedule`), offer [work](references/work.md) in one line — "Work through them together? (say "let's work")" — when all hold:
 
 - the connector exists;
 - there is a signal: 3 or more overdue tasks, a day planned past its limit, or the user asked "what's today" ("let's go" or an explicit loop request already is a yes);
@@ -82,21 +93,12 @@ One line, never repeated, never in a reply that already does the work.
 
 ## Sister skills
 
-Who owns what and what travels between skills: [skills map](../setup/references/skills-map.md).
-
-- [work](../work/SKILL.md) — "let's work", "погнали": walks the open tasks one at a time, closes the done ones, does the rest itself.
-- [roadmap](../roadmap/SKILL.md) — "where are we / what's next / what's left on <project>", a
-  handoff, "done <milestone>", or a task whose `originPageId` is a `Plan ·` page; it owns its
-  project's milestone tasks, the one exception to "other skills never create tasks".
-- [partner](../partner/SKILL.md) — business decisions and the work behind them.
-- [search](../search/SKILL.md) — finding things out on the web.
-- [prompt](../prompt/SKILL.md) — prompts and staged prompt plans.
-- [asking](../asking/SKILL.md) — clarifying questions, stress-testing a plan.
-- [critic](../critic/SKILL.md) — reviewing a plan before it is acted on; offered, never forced (below).
-- [learn](../learn/SKILL.md) — "explain X" is an explanation, not a task.
-
-Those skills finish in chat and hand the result here to land in Needt.
+Who owns what: [skills map](references/skills-map.md). [partner](../partner/SKILL.md) decisions
+and ideas · [search](../search/SKILL.md) facts, videos, explanations ·
+[critic](../critic/SKILL.md) a plan under review · [asking](../asking/SKILL.md) questions ·
+[prompt](../prompt/SKILL.md) prompts · [code](../code/SKILL.md) work in a repo. They finish in
+chat and hand the result here to land in Needt.
 
 ## Failing behaviors
 
-Offering `/needt:work` to a newcomer, twice a day or without a signal; offering critic twice, on a reviewed plan or on chores; none on a pasted 4+ step plan; firing on a casual mention; confirming a reversible action; replying to, forwarding or composing mail; claiming a write that failed or ran without the connector; 30 micro-tasks or one "do everything" task; an entry step that is itself a project; duplicates; invented ids, due dates or priorities; pinning without the user's time; a description holding a whole report; asking which workspace when one fits; touching other people's tasks without a yes; memory for one-off details; a report longer than the work; a widget without show_widget; a change described instead of re-rendered; titles in another language, or with a time, emoji, symbols, prefixes or AI-copy wording.
+Offering the work loop to a newcomer, twice a day or without a signal; offering critic twice, on a reviewed plan or on chores; none on a pasted 4+ step plan; firing on a casual mention; confirming a reversible action; replying to, forwarding or composing mail; claiming a write that failed or ran without the connector; 30 micro-tasks or one "do everything" task; an entry step that is itself a project; duplicates; invented ids, due dates or priorities; pinning without the user's time; a description holding a whole report; asking which workspace when one fits; touching other people's tasks without a yes; memory for one-off details; a report longer than the work; a widget without show_widget; a change described instead of re-rendered; titles in another language, or with a time, emoji, symbols, prefixes or AI-copy wording.

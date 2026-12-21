@@ -38,7 +38,7 @@ Where the host can message a running agent, message 2 may go to the same agent i
 Leave the `model` parameter unset so every mind runs on the model this conversation runs on:
 the value is judgment, the exception to delegation's Sonnet default. Each does at most 5
 lookups, only for a number its answer rests on; a failed lookup goes in the gap report. Briefs
-follow [delegation](../../setup/references/delegation.md).
+follow [delegation](../../needt/references/delegation.md).
 
 ## Inline
 

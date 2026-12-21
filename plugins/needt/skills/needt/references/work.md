@@ -1,28 +1,23 @@
----
-name: work
-description: Works through your Needt tasks with you, one at a time. Checks if each is already done, does everything it can itself, asks only for a decision or a physical action. Use for "let's work", "work through my tasks", "/needt:work", "погнали", "давай делать задачи", "поїхали", "lass uns loslegen", "Aufgaben durchgehen", "trabajemos", "au travail". Not for adding one task (needt) or a multi-session plan (roadmap).
----
-
-# Needt · Work
+# Needt · Work (mode of needt)
 
 The job is an empty list at the end, not a list of questions. Claude walks the person's tasks one at a time, does what it can reach itself, and asks the person only for what only they can give. It keeps running while they answer.
 
 ## Setup check
 
-No line starting with `Needt ·` in this conversation yet → run [setup](../setup/SKILL.md), print its line first and continue in the same reply. Present → reuse it (`questions`, `widgets`, `agents`).
+No line starting with `Needt ·` in this conversation yet → run [setup](setup.md), print its line first and continue in the same reply. Present → reuse it (`questions`, `widgets`, `agents`).
 
 No Needt connector → say once that the loop needs it (it comes with Pro) and offer the same walk as text on the tasks the person pastes; never claim a task closed.
 
 ## Sister skills
 
-Who owns what and what travels between skills: [skills map](../setup/references/skills-map.md).
+Who owns what and what travels between skills: [skills map](skills-map.md).
 
-- [needt](../needt/SKILL.md) — every read and write of tasks, pages, memory; its title and permission rules apply.
-- [search](../search/SKILL.md) — a task that is a lookup; Quick per task, the evidence back as one line.
-- [partner](../partner/SKILL.md) — a task that is a business decision; it does the numbers, the verdict comes back.
-- [asking](../asking/SKILL.md) — the wording of the one question when a task needs the person's decision.
-- [roadmap](../roadmap/SKILL.md) — a task that is a milestone of a board: closing it needs the board's evidence rule.
-- [critic](../critic/SKILL.md) — a task that is a plan about to go live.
+- [needt](../SKILL.md) — every read and write of tasks, pages, memory; its title and permission rules apply.
+- [search](../../search/SKILL.md) — a task that is a lookup; Quick per task, the evidence back as one line.
+- [partner](../../partner/SKILL.md) — a task that is a business decision; it does the numbers, the verdict comes back.
+- [asking](../../asking/SKILL.md) — the wording of the one question when a task needs the person's decision.
+- [roadmap](roadmap.md) — a task that is a milestone of a board: closing it needs the board's evidence rule.
+- [critic](../../critic/SKILL.md) — a task that is a plan about to go live.
 
 ## 1. Start
 
@@ -37,13 +32,13 @@ Who owns what and what travels between skills: [skills map](../setup/references/
 - Done with evidence → `needt_complete_task`, one line `closed: <evidence>`, next task, no question.
 - Evidence partial or guessed → not done; the ask says what is missing.
 
-**b. Not done → do everything reachable yourself.** A draft, a lookup ([search](../search/SKILL.md)), a calculation, a plan ([partner](../partner/SKILL.md)), a Needt edit, a browser or connector action inside the permissions you have. Two independent parts → sub-agents per [delegation](../setup/references/delegation.md).
+**b. Not done → do everything reachable yourself.** A draft, a lookup ([search](../../search/SKILL.md)), a calculation, a plan ([partner](../../partner/SKILL.md)), a Needt edit, a browser or connector action inside the permissions you have. Two independent parts → sub-agents per [delegation](delegation.md).
 
 Ask the person only for a login or password, money, sending or publishing, a physical action, or a decision. The ask is exactly one question with 2–4 options (`AskUserQuestion` when `questions: click`; else one text line where "yes" accepts the recommended option), recommended option first. Before asking, pre-work every remaining task you can do without the person (evidence checks, closes, drafts), then ask; the question comes last in the message and the loop resumes on the answer.
 
 **c. Close.** The work is done → `needt_complete_task`. A decision was made → `needt_remember` (kind `fact`) or the decisions page, one line `Saved: …`.
 
-**d. Big task.** Cannot be finished in this sitting → name a first step of 15 minutes or less (the entry step of [breakdown](../needt/references/breakdown.md)), do it now, leave the task open with that step.
+**d. Big task.** Cannot be finished in this sitting → name a first step of 15 minutes or less (the entry step of [breakdown](breakdown.md)), do it now, leave the task open with that step.
 
 **Telling the task.** The gist and what is needed from the person, one or two lines. Never retell the whole task.
 
@@ -61,7 +56,7 @@ Ask the person only for a login or password, money, sending or publishing, a phy
 - Money tasks (paying, charging, buying, a transfer): prepare everything, ask once; no action without the person's word.
 - Sending, posting, publishing, inviting: a draft and one question, never the act.
 - Deleting a task: only on a yes. Reversible edits run at once.
-- Memory: [memory rules](../needt/references/memory.md).
+- Memory: [memory rules](memory.md).
 
 ## Failing behaviors
 

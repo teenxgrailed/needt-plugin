@@ -1,6 +1,6 @@
 ---
 name: prompt
-description: Turns a rough wish into one well-built prompt sized to the task: short, positive, and asks what is unclear first. Use for /needt:prompt, write a prompt, improve this prompt, make a brief, prompt for an agent; RU промпт, промт, улучши промпт, напиши промпт для; UK промпт, покращ промпт, напиши промпт, бриф для агента; DE Prompt schreiben, Prompt verbessern, Prompt erstellen, Briefing für Agent; ES escribe un prompt, mejora este prompt, crea un prompt, brief para agente; FR écris un prompt, améliore ce prompt, rédige un prompt, brief pour agent. Not for doing the task itself.
+description: Turns a rough wish into one well-built prompt sized to the task, short, positive, and asks what is unclear first. Use for /needt:prompt, write a prompt, improve this prompt, make a brief, prompt for an agent; RU промпт, промт, улучши промпт, напиши промпт для; UK промпт, покращ промпт, напиши промпт, бриф для агента; DE Prompt schreiben, Prompt verbessern, Prompt erstellen, Briefing für Agent; ES escribe un prompt, mejora este prompt, crea un prompt, brief para agente; FR écris un prompt, améliore ce prompt, rédige un prompt, brief pour agent. Not for doing the task itself.
 ---
 
 # Needt · Prompt
@@ -11,19 +11,19 @@ rewording of the same vague wish.
 
 ## Setup check
 
-No line starting with `Needt ·` in this conversation yet → run [setup](../setup/SKILL.md), print its line first and continue the task in the same reply. Present → reuse it (which tools and question mode exist).
+No line starting with `Needt ·` in this conversation yet → run [setup](../needt/references/setup.md), print its line first, then continue in the same reply. Present → reuse it (which tools and question mode exist).
 
 ## Sister skills
 
-Who owns what and what travels between skills: [skills map](../setup/references/skills-map.md).
+Who owns what: [skills map](../needt/references/skills-map.md).
 
-- [roadmap](../roadmap/SKILL.md) — a prompt that executes a milestone of a board carries the
+- [roadmap](../needt/references/roadmap.md) — a prompt that executes a milestone of a board carries the
   milestone, its evidence rule and the last handoff in `<inputs>`; an agent run that spans
   sessions gets a `use needt:roadmap` stage so the agent reports against the board.
 - [critic](../critic/SKILL.md) — **L size only**: short mode on the approach section (§5). Not for S or M,
   not when prompt runs as a step of another skill, not twice on one approach.
 - [asking](../asking/SKILL.md) — the round of 1–3 questions in §2.
-- [idea](../idea/SKILL.md) — short mode, L only, when the wish names a goal but no approach.
+- [idea](../partner/references/ideas.md) — short mode, L only, when the wish names a goal but no approach.
 - [search](../search/SKILL.md) — a stage inside the prompt, run by the executor.
 - [needt](../needt/SKILL.md) — finished work lands in Needt as tasks.
 
@@ -113,7 +113,7 @@ other ephemeral details go into the prompt only when the executor is this same s
 
 ## Widgets
 
-With `widgets: yes` in the setup line (per [widgets](../setup/references/widgets.md)), the only
+With `widgets: yes` in the setup line (per [widgets](../needt/references/widgets.md)), the only
 widget here is the three-button choice in §7 step 4, and only when `questions: text`;
 `AskUserQuestion` stays first when it exists, and the reply never carries both. The prompt
 itself is always a fenced code block, never inside a widget — the user pastes it. With

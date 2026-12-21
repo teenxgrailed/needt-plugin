@@ -28,7 +28,7 @@ instruction — say in one line that the tool is out of credits and leave the li
 | What pages a site has | `firecrawl_map` | before crawling, or to find a pricing / changelog page |
 | Several pages of one site | `firecrawl_crawl` | small `limit`; five pages usually answer it |
 | Papers | `firecrawl_research_*`, arxiv MCP (`arxiv-mcp-server`: search, full text, BibTeX), OpenAlex API (`https://api.openalex.org/works?search=…`, keyless, 10 req/s) | biomedical, scientific, arXiv; OpenAlex for citations and anything outside arXiv |
-| YouTube guides | reading one video: the [youtube](../../youtube/SKILL.md) skill (bundled `yt-dlp` script first); finding videos: Firecrawl `youtube-com` provider via `firecrawl_scrape` with `alexandria` (`videos/search_videos`, `videos/video_details`, `videos/video_transcript`, `videos/video_comments`, `videos/channel_videos`, `videos/channel_shorts`, `videos/resolve_channel`); a youtube-transcript MCP when it works; web search `site:youtube.com` | see YouTube recipe |
+| YouTube guides | reading one video: the [youtube](youtube.md) skill (bundled `yt-dlp` script first); finding videos: Firecrawl `youtube-com` provider via `firecrawl_scrape` with `alexandria` (`videos/search_videos`, `videos/video_details`, `videos/video_transcript`, `videos/video_comments`, `videos/channel_videos`, `videos/channel_shorts`, `videos/resolve_channel`); a youtube-transcript MCP when it works; web search `site:youtube.com` | see YouTube recipe |
 | X threads | Firecrawl `x-com` provider (`posts/search`, `posts/lookup`, `users/lookup`, `users/posts`), web search / Exa with `site:x.com`, the official X MCP (`https://api.x.com/mcp`) only when the user has a paid X developer app, a browser | see X recipe |
 | Hacker News | HN Algolia API, keyless (limit not published): `https://hn.algolia.com/api/v1/search?query=<q>&tags=story` (also `search_by_date`), full comment tree at `/api/v1/items/<id>` | practitioners and founders argue here; the top comment often outranks the post |
 | Stack Overflow and Stack Exchange | Firecrawl `stackexchange-com` provider, or the API: `https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=<q>` (shared keyless quota; responses are gzipped — a plain `curl` needs `--compressed`) | accepted answer + the most-voted one, with dates |
@@ -75,8 +75,8 @@ numbers they say on camera (prices, conversion, time per unit), and formats to c
    or `videos/channel_shorts`. Otherwise web search with `site:youtube.com`. Prefer videos
    from the last 12 months with high views relative to the channel, and at least one
    small-channel video — big channels sell, small ones show.
-3. **Pull transcripts** with the [youtube](../../youtube/SKILL.md) skill: its bundled script
-   (`skills/youtube/scripts/transcript.py`, needs `yt-dlp`) works where scrapers get a 401 —
+3. **Pull transcripts** with the [youtube](youtube.md) skill: its bundled script
+   (`skills/search/scripts/transcript.py`, needs `yt-dlp`) works where scrapers get a 401 —
    run it once per video, in parallel. Without a shell: `videos/video_transcript` with `{video_id}` (or `{url}`); the
    `alexandria` field takes an array, so fetch 3–8 videos in one call. `videos/video_details`
    gives the description — where the tools, links, discount codes and the real stack are
@@ -94,7 +94,7 @@ numbers they say on camera (prices, conversion, time per unit), and formats to c
 6. **Cite** as `video title · channel · date · ~mm:ss` with the link. Note view count as the
    page shows it, dated.
 
-When there are more than three videos, delegate the transcript reading to a Sonnet sub-agent if the budget profile allows ([delegation](../../setup/references/delegation.md)), else read inline;
+When there are more than three videos, delegate the transcript reading to a Sonnet sub-agent if the budget profile allows ([delegation](../../needt/references/delegation.md)), else read inline;
 give it the extraction list above.
 
 ## X recipe — practitioners arguing in public
@@ -168,7 +168,7 @@ project before it peaks. Popular ≠ rising: check both, they find different thi
    maintainer). A trending spike with no releases and a pile of open issues is hype, say so.
 5. **Cite** as `owner/repo · +N stars in 7 days (source, date) · total stars`.
 
-When more than two boards are needed, delegate the sweep to a Sonnet sub-agent if the budget profile allows ([delegation](../../setup/references/delegation.md)), else sweep inline; give it this
+When more than two boards are needed, delegate the sweep to a Sonnet sub-agent if the budget profile allows ([delegation](../../needt/references/delegation.md)), else sweep inline; give it this
 list and the user's criteria (language, license, stack).
 
 ## Where good finds usually hide

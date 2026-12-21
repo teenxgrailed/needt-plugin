@@ -14,7 +14,7 @@ Read on the first call, when no board exists (SKILL.md §2).
    `▲ removed:` line is not a milestone. Show critic's block (heading, findings) directly above the
    revised list, plus one line `Changed: <titles>` when a milestone was dropped, added or
    reordered, and ask `Build from the revised list?` Nothing is created before the answer
-   (same rule as a batch in [commands](commands.md)): yes → the board from the revised list;
+   (same rule as a batch in [commands](roadmap-commands.md)): yes → the board from the revised list;
    no → from the user's list as given, findings not logged. No `defer`, `reprioritize` or
    `remove` lines at creation (nothing existed yet): the one log line carries the reason, see
    step 5.

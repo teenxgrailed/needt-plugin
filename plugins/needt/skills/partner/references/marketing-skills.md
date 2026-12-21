@@ -1,7 +1,7 @@
 # Specialist skill routing
 
 The general rules for using any skill the user has installed are in
-[user-skills](../../setup/references/user-skills.md); this file adds the marketing and
+[user-skills](../../needt/references/user-skills.md); this file adds the marketing and
 small-business specifics.
 
 Names below are discovery hints, not guaranteed commands. The host's installed catalog and

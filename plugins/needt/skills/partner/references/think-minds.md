@@ -25,7 +25,7 @@ the model in the `Think ·` line.
 Each mind does its own fact lookups, at most 5, only for a number its pick rests on. A lookup
 tool that fails is reported in the gap report and the mind goes on with a labelled assumption.
 
-Each brief follows the brief rules in [delegation](../../setup/references/delegation.md) and asks
+Each brief follows the brief rules in [delegation](../../needt/references/delegation.md) and asks
 for the same return shape: the pick in one sentence; the reasoning in at most ten lines; the
 other routes one line each; the strongest objection; what would make the pick wrong; the first
 step; confidence with what it rests on; a gap report (what could not be verified, each looked-up

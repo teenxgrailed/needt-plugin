@@ -6,7 +6,7 @@ per question, the gap question last, at most 4 questions a round.
 
 ## Widget (`questions: text` and `widgets: yes`)
 
-Per [widgets](../../setup/references/widgets.md): one elicitation widget per round
+Per [widgets](../../needt/references/widgets.md): one elicitation widget per round
 (`read_me` with `elicitation`, once). One form, up to 4 questions, each with 2–4 options as
 pills or cards, the recommended option first and marked, the idea option marked, an "Other"
 escape where a free answer is plausible; the shell returns the answers as one line. Never both

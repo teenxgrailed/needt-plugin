@@ -13,14 +13,14 @@ they had not thought of — not with a questionnaire.
 
 ## Setup check
 
-No line starting with `Needt ·` in this conversation yet → run [setup](../setup/SKILL.md), print its line first and continue the task in the same reply. Present → reuse it (whether clickable questions exist).
+No line starting with `Needt ·` in this conversation yet → run [setup](../needt/references/setup.md), print its line first, then continue in the same reply. Present → reuse it (whether clickable questions exist).
 
 ## Sister skills
 
-Who owns what and what travels between skills: [skills map](../setup/references/skills-map.md).
+Who owns what: [skills map](../needt/references/skills-map.md).
 
 - [critic](../critic/SKILL.md) — a finished plan to review; critic sends its open decisions here in short mode. Asking never calls or offers critic; a round run from inside critic ends the chain.
-- [roadmap](../roadmap/SKILL.md) — a full interview on a project with a board starts from the board; the decisions become milestones or `Decide: …` milestones there.
+- [roadmap](../needt/references/roadmap.md) — a full interview on a project with a board starts from the board; the decisions become milestones or `Decide: …` milestones there.
 - [partner](../partner/SKILL.md) — a buy / no-buy or money call that needs executed numbers.
 - [needt](../needt/SKILL.md) — finished work lands in Needt as tasks.
 
@@ -106,9 +106,9 @@ open this round belongs to a later round.
 ## 7. Facts vs decisions
 
 Finding **facts** is your job, never the user's: files, notes, connected tools, the web; more
-than a couple of calls → a Sonnet sub-agent per [delegation](../setup/references/delegation.md).
+than a couple of calls → a Sonnet sub-agent per [delegation](../needt/references/delegation.md).
 Never turn a lookup into a question; a running lookup only holds the questions downstream of
-it. A YouTube link is read through [youtube](../youtube/SKILL.md) first. The **decisions** are the user's.
+it. A YouTube link is read through [youtube](../search/references/youtube.md) first. The **decisions** are the user's.
 Decisions already recorded as settled are not reopened unless a new fact breaks them; say so
 once if it does.
 
@@ -117,7 +117,7 @@ once if it does.
 The frontier is empty: every branch visited, nothing silently assumed. Then a short list of
 every decision made, with the ideas the user took marked as such; no irreversible action until
 the user confirms. Decisions about a project with a board, or a
-sequence spanning sessions → [roadmap](../roadmap/SKILL.md) as milestones (open ones as
+sequence spanning sessions → [roadmap](../needt/references/roadmap.md) as milestones (open ones as
 `Decide: …`); the rest → [needt](../needt/SKILL.md) or [partner](../partner/SKILL.md).
 
 ## Failing behaviors

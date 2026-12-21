@@ -1,9 +1,4 @@
----
-name: youtube
-description: Reads a YouTube video (title, channel, date, chapters, full timestamped transcript), then answers from it. Fires on any youtube.com, youtu.be or Shorts link, whatever else the message asks; the link is read first. Use for "summarize this video", "what does this video say", "transcript", "/needt:youtube", "перескажи видео", "что в этом видео", "транскрипт", "про що відео", "транскрипція", "was steht im Video", "Transkript", "resume el vídeo", "transcripción", "résume la vidéo", "transcription". Not for finding videos (search).
----
-
-# Needt · YouTube
+# Needt · YouTube (mode of search)
 
 The job: understand what the video says, as if you had watched it, and answer the user's real
 question about it, with timestamps. A summary of the title and description is not that. A
@@ -11,7 +6,7 @@ transcript dumped into the chat is not that either.
 
 ## Setup check
 
-No line starting with `Needt ·` in this conversation yet → run [setup](../setup/SKILL.md),
+No line starting with `Needt ·` in this conversation yet → run [setup](../../needt/references/setup.md),
 print its line first and continue in the same reply; the `YouTube ·` header below is the
 first line of this skill's own report, after it. Present → reuse it.
 
@@ -21,12 +16,11 @@ A YouTube link in a message is input, not a request. Whatever the message asks �
 задачи из этого видео», "is the plan in this talk any good?", "compare this with Notion",
 "what do people say about this?" — the video is read with section 1 before anything else, and
 the skill that owns the request (needt, critic, partner, search, prompt, asking) works from
-the transcript file. The user never has to say "watch it" or name this skill. Without a link,
-the skill fires only on the phrases in its description.
+the transcript file. The user never has to say "watch it".
 
 ## Used by other skills — the contract
 
-Who calls this skill and what comes back: [skills map](../setup/references/skills-map.md).
+Who calls this skill and what comes back: [skills map](../../needt/references/skills-map.md).
 
 Any Needt skill that meets a video calls this one in place (no hand-off, no user prompt):
 
@@ -44,21 +38,21 @@ Who calls it for what:
 
 | Caller | The video is… | What it takes from the transcript |
 |---|---|---|
-| [needt](../needt/SKILL.md) | a how-to, a checklist, a plan to follow | the steps in order → tasks, each with the `[mm:ss]` in the description |
-| [search](../search/SKILL.md) | one of the sources it picked | tools, numbers, claims with timestamps, cross-checked against other sources |
-| [critic](../critic/SKILL.md) | a plan, a strategy, a pitch | the plan as stated, then the normal critique |
-| [partner](../partner/SKILL.md) | a competitor, a method, an idea the user brings | what is actually claimed vs what the user's data says |
-| [prompt](../prompt/SKILL.md) | material for the prompt | the key points into `<inputs>`, cited with timestamps |
-| [asking](../asking/SKILL.md) | a fact a question depends on | the fact, looked up, never asked |
-| [setup](../setup/SKILL.md) | — | lists which transcript routes exist here |
+| [needt](../../needt/SKILL.md) | a how-to, a checklist, a plan to follow | the steps in order → tasks, each with the `[mm:ss]` in the description |
+| [search](../SKILL.md) | one of the sources it picked | tools, numbers, claims with timestamps, cross-checked against other sources |
+| [critic](../../critic/SKILL.md) | a plan, a strategy, a pitch | the plan as stated, then the normal critique |
+| [partner](../../partner/SKILL.md) | a competitor, a method, an idea the user brings | what is actually claimed vs what the user's data says |
+| [prompt](../../prompt/SKILL.md) | material for the prompt | the key points into `<inputs>`, cited with timestamps |
+| [asking](../../asking/SKILL.md) | a fact a question depends on | the fact, looked up, never asked |
+| [setup](../../needt/references/setup.md) | — | lists which transcript routes exist here |
 
 ## 1. Get the transcript — first route that works
 
-1. **Bundled script (shell available).** It sits next to this file:
-   `scripts/transcript.py` (use the base directory the host gave for this skill).
+1. **Bundled script (shell available).** It is in the `search` skill:
+   `../scripts/transcript.py` from this file's folder, whichever skill sent you here.
 
    ```bash
-   python3 -I <skill-dir>/scripts/transcript.py "<url or id>" [--lang ru,en] [--out DIR]
+   python3 -I <folder of this file>/../scripts/transcript.py "<url or id>" [--lang ru,en] [--out DIR]
    ```
 
    It writes `<out>/<id>.md` (default: the system temp dir, `needt-youtube/`) with the metadata,
@@ -80,7 +74,7 @@ Who calls it for what:
    video from its title, thumbnail or memory as if it had been read.
 
 Several videos: run the script once per video in parallel; more than three long ones go to
-Sonnet sub-agents per [delegation](../setup/references/delegation.md), each given section 2
+Sonnet sub-agents per [delegation](../../needt/references/delegation.md), each given section 2
 of this file and the file path.
 
 ## 2. Read it
@@ -113,4 +107,4 @@ Then, in the user's language:
 
 Cite as `[mm:ss]` linked to `https://youtu.be/<id>?t=<seconds>` where links render. Keep the
 file: follow-up questions about the same video are answered from it without fetching again.
-Actionable steps the user wants to do → hand them to [needt](../needt/SKILL.md).
+Actionable steps the user wants to do → hand them to [needt](../../needt/SKILL.md).
