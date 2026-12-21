@@ -28,7 +28,7 @@ Four options, always these four; the user's own text decides between `team` and 
 
 "Which of these do you want to connect now?" Offer only kinds that are not present in the
 tool catalog; each description carries its free option from
-[tools-help](../references/tools-help.md):
+[tools-help](tools-help.md):
 
 - Needt connector — comes with Needt Pro; planner skills and memory need it. Customize →
   Connectors in Claude; `claude mcp add …` in Claude Code.

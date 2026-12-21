@@ -22,7 +22,7 @@ search, checked 19.12.26). It sees only Needt, the AI's memory and, read-only, m
 calendar when they are connected. It marks a task done only on evidence (a note in the task, a
 merged pull request, a sent email, a meeting that took place); everything else goes to
 `toConfirm` in its report. So every chat writes what matters into Needt as it happens: see
-needt's [memory](../../needt/references/memory.md), section "For the daily agent".
+needt's [memory](memory.md), section "For the daily agent".
 
 ## Claude steps (checked 19.12.26)
 

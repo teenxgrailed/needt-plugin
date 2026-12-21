@@ -1,7 +1,7 @@
 {
   "name": "needt",
-  "version": "0.21.0",
-  "description": "Your Needt planner in every chat, plus partner, search, prompt, asking, critic, think, idea, roadmap, learn, youtube and work skills, and memory that follows you.",
+  "version": "0.22.0",
+  "description": "Your Needt planner in every chat, plus partner, search, critic, asking, prompt and code skills, and memory that follows you.",
   "author": {
     "name": "Needt"
   },
@@ -18,7 +18,9 @@
     "critic",
     "think",
     "idea",
-    "learn",
+    "code",
+    "code-review",
+    "debugging",
     "roadmap"
   ]
 }

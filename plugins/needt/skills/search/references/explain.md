@@ -1,9 +1,4 @@
----
-name: learn
-description: Explains one thing so it sticks, with the mechanism, one example from your world, a diagram if widgets render, one check question. Use for "explain", "help me understand", "how does X work", "what is X", "/needt:learn", "объясни", "хочу понять", "как работает", "почему", "поясни", "як це працює", "що таке", "чому", "erkläre mir", "wie funktioniert", "was ist", "warum", "explícame", "cómo funciona", "qué es", "por qué", "explique-moi", "comment ça marche", "c'est quoi", "pourquoi". Not for facts (search), plans (asking).
----
-
-# Needt · Learn
+# Needt · Explain (mode of search)
 
 The job is that the user **can explain the thing back afterwards**. One explanation, sized
 to the idea, that ends with the user producing one answer — not a lecture, not a course,
@@ -11,17 +6,17 @@ not a question loop. Everything stays in one reply plus one short reaction.
 
 ## Setup check
 
-No line starting with `Needt ·` in this conversation yet → run [setup](../setup/SKILL.md), print its line first and continue the task in the same reply. Present → reuse it (`widgets` decides whether a diagram is drawn, `memory` what is known about the level).
+No line starting with `Needt ·` in this conversation yet → run [setup](../../needt/references/setup.md), print its line first and continue the task in the same reply. Present → reuse it (`widgets` decides whether a diagram is drawn, `memory` what is known about the level).
 
 ## Sister skills
 
-Who owns what and what travels between skills: [skills map](../setup/references/skills-map.md).
+Who owns what and what travels between skills: [skills map](../../needt/references/skills-map.md).
 
-- [search](../search/SKILL.md) — a fact the explanation needs and you are not sure of; a
+- [search](../SKILL.md) — a fact the explanation needs and you are not sure of; a
   question that is really a lookup goes there entirely.
-- [youtube](../youtube/SKILL.md) — a video link in the request is read first (its contract
+- [youtube](youtube.md) — a video link in the request is read first (its contract
   section); the explanation is then built from what the video says, with `[mm:ss]`.
-- [roadmap](../roadmap/SKILL.md) — a project's roadmap is a board there; a subject's map stays here.
+- [roadmap](../../needt/references/roadmap.md) — a project's roadmap is a board there; a subject's map stays here.
 
 ## 1. Level and language
 
@@ -31,7 +26,7 @@ Who owns what and what travels between skills: [skills map](../setup/references/
 - The user's language, with the subject's terms in their own language where that is what
   the user will meet (`der Nebensatz`, `useEffect`).
 - A fact you are not sure of — a date, a number, a rule — is checked with
-  [search](../search/SKILL.md) (Quick) before it goes in. Never explain a guess.
+  [search](../SKILL.md) (Quick) before it goes in. Never explain a guess.
 
 ## 2. The explanation
 
@@ -41,7 +36,7 @@ Who owns what and what travels between skills: [skills map](../setup/references/
 2. **One example from the user's own world** when memory or the conversation gives one
    (their project, their job, their exam); otherwise the plainest possible
    example, never a textbook one.
-3. **One diagram** when `widgets: yes` ([widgets](../setup/references/widgets.md),
+3. **One diagram** when `widgets: yes` ([widgets](../../needt/references/widgets.md),
    `read_me` with `diagram` once per conversation): an illustrative diagram of the
    mechanism — the metaphor is the explanation — not a flowchart of parts. Every node is
    clickable and sends a question about that part (`sendPrompt('Why does X …?')`), so the
@@ -73,7 +68,7 @@ other angle, in 2–4 lines, and done; no second question unless the user asks f
 ## 4. Memory
 
 Two lines per subject at most, through `needt_remember` per
-[memory](../needt/references/memory.md), each reported in one line when written:
+[memory](../../needt/references/memory.md), each reported in one line when written:
 
 - `[fact] level: <subject> <level>` when the check answer makes it clear;
 - `[fact] <subject> map: passed intro, loops; next functions` — the map's state, one line

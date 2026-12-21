@@ -10,7 +10,7 @@ or store connector for real revenue, analytics for real traffic, mail for the re
 thread, a CRM for the real pipeline, GitHub for the real state of the code, social tools for
 real reach. Quote the two or three figures or lines that matter, never the dump. A YouTube
 link the user brings (a competitor's launch, a method, "look what this guy does") is read
-first through [youtube](../../youtube/SKILL.md) — its contract section — and the claims in it
+first through [youtube](../../search/references/youtube.md) — its contract section — and the claims in it
 are checked against the user's own numbers, not taken on faith.
 
 Write through a tool only for a reversible action the user asked for (a draft, a label, a post
@@ -44,7 +44,7 @@ line.
 ## Sub-agents
 
 Sweeps, comparisons and reading many sources (pages, threads, a long mailbox, several data
-exports) run per the budget profile in [delegation](../../setup/references/delegation.md),
+exports) run per the budget profile in [delegation](../../needt/references/delegation.md),
 in parallel where it allows. The judgment, the pick and the verdict stay in the main conversation.
 
 ## Register
@@ -70,7 +70,7 @@ Ending: the result → at most two questions → one line for a step that needs 
 
 ## Widgets
 
-With `widgets: yes` (per [widgets](../../setup/references/widgets.md)):
+With `widgets: yes` (per [widgets](../../needt/references/widgets.md)):
 
 - A money verdict is metric cards: the three numbers that decide it (margin or break-even,
   worst realistic case, the signal to watch). When scenarios are compared, add one chart.

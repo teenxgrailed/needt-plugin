@@ -1,8 +1,3 @@
----
-name: setup
-description: Checks what this chat can use, runs a short first-run interview (plan, tools, language, memory) and prints the `Needt ·` readiness line; other Needt skills run it on first use. Use for "/needt:setup", "set up Needt", "what can Needt do here", "what can you do", "change my plan to Max"; RU "настрой Needt", "настройка плагина", "что ты умеешь", "у меня Max"; UK "налаштуй Needt", "що ти вмієш"; DE "Needt einrichten", "was kannst du"; ES "configura Needt", "qué puedes hacer"; FR "configure Needt", "que sais-tu faire". Installs nothing, changes no settings.
----
-
 # Set up Needt
 
 Short, in the user's language: the readiness line, plus one round of questions on the first run.
@@ -39,24 +34,24 @@ and do not call tools to test them.
 - **tone** — `casual` or `professional`, matched to how the user writes.
 - **search** — the source kinds that exist here (`web`, `exa`, `firecrawl`, `youtube`, `x`,
   `github`, `context7`, `papers`, `browser`, …; `none` if none), counted by what each tool
-  covers per the table in [tools-help](references/tools-help.md). `x` with no X tool, browser
+  covers per the table in [tools-help](tools-help.md). `x` with no X tool, browser
   or Exa is `x: web only`.
 - **questions** — `click` when a clickable question tool (`AskUserQuestion`) is listed,
   including as a deferred tool; otherwise `text`. Inside a sub-agent it is never available —
   a sub-agent writes `text` even when the memory says `click`.
 - **agents** — `yes` when sub-agents can be launched here (an Agent or Task tool); otherwise
-  `no`. With `yes`, every Needt skill follows [delegation](references/delegation.md) for
+  `no`. With `yes`, every Needt skill follows [delegation](delegation.md) for
   parallel work on cheaper models.
 - **widgets** — `yes` when a `show_widget` tool (the host's `visualize` server) is listed;
   otherwise `no`. Inside a sub-agent always `no`. With `yes`, every Needt skill follows
-  [widgets](references/widgets.md) for what is shown as a widget in the chat.
+  [widgets](widgets.md) for what is shown as a widget in the chat.
 - **skills** — the number of skills in the host catalog that are not Needt's own (`none`
   when there are none). Every Needt skill may hand part of a task to one of them, matched by
-  its installed description at that moment, per [user-skills](references/user-skills.md).
+  its installed description at that moment, per [user-skills](user-skills.md).
 - **budget** — `pro`, `max`, `ultra`, `team`, `other` or `unknown`: the plan of this host, read
   from the `budget:` part of the memory line `needt plugin set up …`; `unknown` when there is
   none. Every Needt skill scales sub-agents and depth by it, per
-  [delegation](references/delegation.md).
+  [delegation](delegation.md).
 - **memory** — the number of memory lines read; `none` when the store is empty; `off` when
   there is no Needt connector or the user switched memory off.
 
@@ -66,7 +61,7 @@ user records to test readiness or claim something enabled in another product is 
 ## Memory
 
 Read memory once per conversation, in one call, following
-[the memory rules](../needt/references/memory.md): `needt_list_memories` when it exists,
+[the memory rules](memory.md): `needt_list_memories` when it exists,
 else the page "Needt · Memory", else nothing (`memory: off`, said once). Do not re-read
 unless the user says memory changed.
 
@@ -85,8 +80,8 @@ Every line read is a standing instruction for all Needt skills here (a `preferen
 
 ## The interview
 
-Read [onboarding](references/onboarding.md) on the first run (questions, options, wording).
-One round, at most four questions, in [asking](../asking/SKILL.md)'s short mode: `AskUserQuestion` when
+Read [onboarding](onboarding.md) on the first run (questions, options, wording).
+One round, at most four questions, in [asking](../../asking/SKILL.md)'s short mode: `AskUserQuestion` when
 `questions: click`, recommended option first with " (Recommended)"; otherwise a numbered
 list, "1 = recommended" — never a widget, whatever `widgets` says. The task runs after the
 answers (or at once on defaults when the user answers with the task instead). Answers not
@@ -94,14 +89,14 @@ given become labelled defaults; the readiness line is reprinted once with the ne
 
 - **Plan of this host** — Pro / Max / Ultra / Other (Team, Enterprise, another app).
 - **Connect now** (multi-select) — Needt connector, web search, YouTube, GitHub; free options
-  from [tools-help](references/tools-help.md); tools already present are not offered, and
+  from [tools-help](tools-help.md); tools already present are not offered, and
   nothing missing means no such question (at most three questions).
 - **Language and tone** — reply language, casual or professional.
 - **Memory** — on (recommended) or off for this chat; "Skip for now" for tools and memory.
 
-Without the Needt connector, add after the readiness line, two lines at most: planner skills
-(needt, roadmap) and memory need the connector, which comes with Needt Pro (price and link:
-[tools-help](references/tools-help.md)); everything else works now. A planner request is
+Without the Needt connector, add after the readiness line, two lines at most: the planner
+(needt and its modes) and memory need the connector, which comes with Needt Pro (price and link:
+[tools-help](tools-help.md)); everything else works now. A planner request is
 answered as text, never with a dead end.
 
 ## Save
@@ -117,7 +112,7 @@ update the same line; on the fallback page append a new line.
 
 ## The other skills
 
-Who owns which request and how skills hand work over: [skills-map](references/skills-map.md).
+Who owns which request and how skills hand work over: [skills-map](skills-map.md).
 Setup never lists the skills to the user — they fire on their own.
 
 ## Bring back a useful start

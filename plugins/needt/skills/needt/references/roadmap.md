@@ -1,9 +1,4 @@
----
-name: roadmap
-description: Keeps a project roadmap alive across sessions as a board in Needt, with next steps computed and done marked only on evidence. Use for /needt:roadmap, roadmap, milestones, where are we, what's left, what's next on, handoff, roadmap commands; RU роадмап, вехи, где мы, что осталось, на чём остановились; UK роудмап, віхи, де ми, що залишилось; DE Roadmap, Meilensteine, wo stehen wir, Übergabe; ES hoja de ruta, hitos, dónde estamos, qué falta; FR feuille de route, jalons, où en est-on, passation. Not for day or week schedules, plan review or learning a subject.
----
-
-# Needt · Roadmap
+# Mode of needt · Roadmap
 
 The job is that **any session, today or in a month, can open the project and know where it
 stands in one call**: what is done, being worked on, blocked, next, and what the last session
@@ -12,39 +7,39 @@ this chat is never the source of truth.
 
 ## Setup check
 
-No line starting with `Needt ·` in this conversation yet → run [setup](../setup/SKILL.md),
+No line starting with `Needt ·` in this conversation yet → run [setup](setup.md),
 print its line first and continue in the same reply. Present → reuse it (`widgets` decides
 the board's form, `memory` may name the project).
 
 ## Sister skills
 
-Who owns what and what travels between skills: [skills map](../setup/references/skills-map.md).
+Who owns what and what travels between skills: [skills map](skills-map.md).
 
-- [needt](../needt/SKILL.md) — writes tasks and pages; its title rules and permissions apply.
+- [needt](../SKILL.md) — writes tasks and pages; its title rules and permissions apply.
   A day or week plan, a single task, "what's today" are its job; it hands "where are we /
   what's next on <project>" and "done <milestone>" here.
-- [partner](../partner/SKILL.md) — decides the move; hands over the sequence once it spans
+- [partner](../../partner/SKILL.md) — decides the move; hands over the sequence once it spans
   more than one session. "Should we do X" on a board's milestone goes back to it.
-- [critic](../critic/SKILL.md) — short mode ([auto](../critic/references/auto.md)) on a new
+- [critic](../../critic/SKILL.md) — short mode ([auto](../../critic/references/auto.md)) on a new
   board's milestones and before an `add` / `reprioritize` batch of 3+; roadmap applies the
   findings only on the user's yes and logs them (`add` / `defer` / `reprioritize`, the finding
   as reason). Critic from here never calls roadmap back; a plan with a `Critic ·` pass is not
   reviewed again.
-- [asking](../asking/SKILL.md) — short mode when the milestones cannot be cut without the
+- [asking](../../asking/SKILL.md) — short mode when the milestones cannot be cut without the
   user (scope, order); a full interview's decisions become milestones or `Decide: …` ones.
-- [search](../search/SKILL.md) — a milestone that needs a fact or an option; the find is
+- [search](../../search/SKILL.md) — a milestone that needs a fact or an option; the find is
   logged on the plan page.
-- [prompt](../prompt/SKILL.md) — a milestone a coding agent or another product will execute
+- [prompt](../../prompt/SKILL.md) — a milestone a coding agent or another product will execute
   gets one prompt with the milestone, its evidence rule and the last handoff.
-- [learn](../learn/SKILL.md) — "roadmap for learning X" is a subject map there, not a board.
-- The user's own skills ([user-skills](../setup/references/user-skills.md)) — a milestone that
+- [learn](../../search/references/explain.md) — "roadmap for learning X" is a subject map there, not a board.
+- The user's own skills ([user-skills](user-skills.md)) — a milestone that
   is their workflow (deploy, review, a deck) runs through their skill; evidence decides done.
 
 ## Commands
 
 `roadmap: where are we` · `open` · `start` · `done` · `add … after …` · `defer` / `remove` ·
 `handoff`, in any language; what each does, and when an `add` / `reprioritize` batch meets critic:
-[references/commands.md](references/commands.md) — read when a `roadmap:` message or board button arrives.
+[references/commands.md](roadmap-commands.md) — read when a `roadmap:` message or board button arrives.
 
 ## 1. Find the board — every call
 
@@ -63,7 +58,7 @@ project). The board is what Needt returns now, never the chat or memory.
 
 3–9 outcome milestones, critic on them (short mode, on yes), then project, plan page, one task per milestone (`autoSchedule: false`,
 `dependsOnId`, `milestone: true`, `roadmapOrder`), `plan-page:` in the project description, `.needt/plan.json`, first log line.
-Steps, with the critic step: [references/create.md](references/create.md) — read on the first call. Re-running on a
+Steps, with the critic step: [references/create.md](roadmap-create.md) — read on the first call. Re-running on a
 project that already has a board never creates a second one: §1 finds it.
 
 ## 3. State — computed, never stored
@@ -89,7 +84,7 @@ the user saying it is done — for a milestone with no external gate. One gated 
 ("the approval email arrived?") even when the user says done. The agent's own "I finished it"
 is not evidence — the milestone stays `current` and the log says `needs check: <what would
 prove it>`. The evidence goes into
-the log line. Evidence checks (is the PR merged, did the tests pass) run per the budget profile in [delegation](../setup/references/delegation.md).
+the log line. Evidence checks (is the PR merged, did the tests pass) run per the budget profile in [delegation](delegation.md).
 
 ## 5. Log — append only
 
@@ -106,7 +101,7 @@ keeps the line. A reorder changes `dependsOnId` with `needt_bulk`.
 Marks: `✓` done · `●` current · `○` next · `✕` blocked.
 
 - `widgets: yes` → one SVG metro map, clickable stations, re-rendered with the same `title`
-  after every change; spec in [references/board.md](references/board.md) — read when drawing the board.
+  after every change; spec in [references/board.md](roadmap-board.md) — read when drawing the board.
 - `widgets: no` → one line, same marks:
   `✓ Auth flow · ● Billing · ○ Onboarding (after Billing) · ✕ Launch (blocked by Billing, Onboarding)`.
 - No Needt connector → `PLAN.md` in the open folder (or one chat block) with the same table,
@@ -129,7 +124,7 @@ only remind; the skill writes the entry.
 
 ## 8. Memory
 
-Only standing rules go through [memory](../needt/references/memory.md): "milestones in
+Only standing rules go through [memory](memory.md): "milestones in
 English", "never mark done without a PR". Board state never goes into memory.
 
 ## Failing behaviors

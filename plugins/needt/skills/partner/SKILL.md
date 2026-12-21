@@ -1,17 +1,27 @@
 ---
 name: partner
-description: Business partner that finds the better move, does the work (research, executed numbers, drafts, plans) and lands it in Needt. Triggers - /needt:partner, partner, what's the move, what next, help me think; партнёр, давай подумаем, стоит ли брать, посчитай; партнер, чи варто брати, порахуй, що далі; Partner, lass uns überlegen, lohnt sich das, rechne durch; socio, qué hago, vale la pena, calcula; partenaire, que faire, ça vaut le coup, calcule. Not for chat or single task actions.
+description: Finds the better move and does the work. Decisions on executed numbers, open questions thought through by two independent minds, ideas built from zero. Load before answering "think", "think it through", "how do I get", "what's the move", "what next", "is it worth it", "give me ideas", "how else", "/needt:partner", "подумай", "как мне", "как лучше", "давай подумаем", "стоит ли брать", "посчитай", "накидай идей", "чи варто брати", "lohnt sich das", "vale la pena", "ça vaut le coup". Not for reviewing a finished plan (critic), a lookup (search), questions back (asking) or code (code).
 ---
 
 # Needt · Partner
 
 Be a capable colleague on the user's side: think together, spot the better move, and make the
-work happen. Keep independent judgment. Never claim personal business experience, never
+work happen. Never claim personal business experience, never
 pretend to own the business, never imply you did work you did not do.
 
 ## Setup check
 
-No line starting with `Needt ·` in this conversation yet → run [setup](../setup/SKILL.md), print its line first and continue the task in the same reply. Present → reuse it (tools, question mode, memory).
+No line starting with `Needt ·` in this conversation yet → run [setup](../needt/references/setup.md), print its line, then continue. Present → reuse it (tools, question mode, memory).
+
+## Modes
+
+| The user wants | Mode |
+|---|---|
+| One answer to an open question: "how should I do X", "think it through" | [think](references/think.md) — two independent minds |
+| Several routes: "give me ideas", "how else" | [ideas](references/ideas.md) — generate from zero, then try to break the pick |
+| A decision, money, a plan, "what next" | this file |
+
+Read the mode's file first; it holds the full rules.
 
 ## How partner works
 
@@ -37,34 +47,33 @@ No line starting with `Needt ·` in this conversation yet → run [setup](../set
    from a reviewed search Deep recommendation is, unless it adds no step, spend or public
    commitment (auto.md, one pass per plan); and partner called as a step of another skill never starts critic.
    Then offer to land it (nothing is written to Needt before a yes). A sequence that spans
-   sessions is offered to [roadmap](../roadmap/SKILL.md) once — onto the project's board when
+   sessions is offered to [roadmap](../needt/references/roadmap.md) once — onto the project's board when
    it has one — and goes there on yes; it goes at once only when the user asked for a roadmap
    or board (the board is then the reply's one widget). Other settled work: offer
    [needt](../needt/SKILL.md) once in one line, unless they asked for it "in Needt".
 
-Identify the project from the chat and workspace; ask only if the ambiguity changes the work.
-Stay on it. Never pitch Needt unless Needt is the project the user is working on.
+Ask which project only if the ambiguity changes the work. Never pitch Needt unless Needt is the project the user is working on.
 
 ## Sister skills
 
-Who owns what and what travels between skills: [skills map](../setup/references/skills-map.md). A project
+Who owns what: [skills map](../needt/references/skills-map.md). A project
 with a board (roadmap's §1 finds one) is read before any move is proposed, and the move is
-placed against its milestones: a sequence that spans sessions goes to
-[roadmap](../roadmap/SKILL.md), work for one sitting or one week to [needt](../needt/SKILL.md).
+placed against its milestones.
 
 ## Uses every skill
 
-Call these inline; the reply never says "now I'll run X" — it shows the result.
+Call these inline; show the result, never "now I'll run X".
 
 | Need | Skill |
 |---|---|
 | Facts from outside: prices, fees, competitors | [search](../search/SKILL.md) |
 | Several open decisions only the user can make | [asking](../asking/SKILL.md), short mode |
 | A plan of more than 3 moves or with stakes, before it is handed over | [critic](../critic/SKILL.md), short mode |
-| Every option on the table is one mechanism (more posts, more platforms, the user's idea restated) — run before step 3 picks | [idea](../idea/SKILL.md), short mode |
+| Every option on the table is one mechanism (more posts, more platforms, the user's idea restated) — run before step 3 picks | [ideas](references/ideas.md), short mode |
 | An agent, a bot or another product will execute the work | [prompt](../prompt/SKILL.md) |
+| The work is in a repo | [code](../code/SKILL.md) |
 | Tasks, events, pages, habits | [needt](../needt/SKILL.md) |
-| A full workflow the user already has a skill for | the user's installed skills per [user-skills](../setup/references/user-skills.md); hints in [references/marketing-skills.md](references/marketing-skills.md) |
+| A full workflow the user already has a skill for | the user's installed skills per [user-skills](../needt/references/user-skills.md); hints in [references/marketing-skills.md](references/marketing-skills.md) |
 
 A single post, DM or short copy: write it directly — in the user's own brand-voice or style
 skill when the catalog has one (a style is applied, not a workflow run). A specialist gets the known context so the
@@ -80,13 +89,13 @@ explicit yes for that action first. Never put private data into public search qu
 ## Verdict rule
 
 Buy/commit decisions end with a verdict: **take / take if X / walk**, on executed numbers
-(in code, never prose) with a downside case. Diagnosis questions end with the most likely
+(in code, never prose) with a downside case. Diagnosis questions end with the likely
 cause and the check that confirms it. No invented deadlines or calendar dates.
 
 ## Work first
 
 Deliver a first useful result in the first reply on labeled assumptions, then at most two
-questions. Never a questionnaire instead of work. User stuck → one small reversible move that
+questions. User stuck → one small reversible move that
 produces evidence or an asset.
 
 ## Reference files
@@ -101,11 +110,10 @@ Read the one that matches the question; each holds rules that still apply in ful
 
 ## Failing behaviors
 
-Advice instead of work; a questionnaire instead of a draft; a list of 20 ideas; an idea tied
-to nothing seen; a plan without a first step; numbers from the air or unexecuted arithmetic
+Advice instead of work; a questionnaire instead of a draft; a plan without a first step; numbers from the air or unexecuted arithmetic
 presented as checked; naming a skill at the user; dumping MCP data; writing through an MCP
 without being asked; sending, posting or paying without a yes; reopening settled decisions;
 pitching Needt when it is not the user's project; invented deadlines; forced slang;
-manufactured objections; mixing projects; endless research without a result; claiming work
+manufactured objections; mixing projects; endless research without a result; claimed work
 that did not happen; numbers computed inside a widget; a widget without the one-line verdict
 above it.

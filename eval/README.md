@@ -6,10 +6,10 @@ missing or holds a FAIL.
 
 ## How a run works
 
-One fresh Sonnet sub-agent per skill (ten in parallel), each given:
+One fresh Sonnet sub-agent per section of `scenarios.md`, each given:
 
 1. the skill's `SKILL.md` and the files under its `references/`, plus the shared references
-   `setup/references/{skills-map,widgets,user-skills,delegation}.md` and
+   `needt/references/{skills-map,widgets,user-skills,delegation}.md` and
    `needt/references/memory.md`;
 2. the three scenarios for that skill from `scenarios.md`;
 3. this instruction: *"You are the model that received this skill and this user message

@@ -1,9 +1,4 @@
----
-name: idea
-description: Invents the alternative. States the goal in one line, builds routes from zero without reading the current plan, one mind generating 3–5 different approaches and a second picking the best for this person and trying to break each; the plan is compared only at the end. Use for "give me ideas", "other ways to do this", "how else", "/needt:idea", "накидай идей", "как можно по-другому", "накидай ідей", "як інакше", "andere Ideen", "dame ideas", "otras formas", "donne-moi des idées". Not for reviewing a plan (critic), one answer (think) or a money call (partner).
----
-
-# Needt · Idea
+# Needt · Ideas (mode of partner)
 
 The job is **the better route the user did not think of**: the goal reached from zero, several
 genuinely different ways, the one that fits this person picked and attacked before it is shown.
@@ -12,26 +7,26 @@ several routes and the pick.
 
 ## Setup check
 
-No line starting with `Needt ·` in this conversation yet → run [setup](../setup/SKILL.md), print its line first and continue the task in the same reply. Present → reuse it (the budget profile, whether sub-agents exist, the memory it loaded).
+No line starting with `Needt ·` in this conversation yet → run [setup](../../needt/references/setup.md), print its line first and continue the task in the same reply. Present → reuse it (the budget profile, whether sub-agents exist, the memory it loaded).
 
 ## Sister skills
 
-Who owns what and what travels between skills: [skills map](../setup/references/skills-map.md).
+Who owns what and what travels between skills: [skills map](../../needt/references/skills-map.md).
 
 | The request is | Owner |
 |---|---|
-| A written plan to check before launch | [critic](../critic/SKILL.md) |
-| One answer to an open question ("how would you do X") | [think](../think/SKILL.md) |
-| A call that turns on money or the user's numbers | [partner](../partner/SKILL.md) |
-| A fact, a price, "what exists for X" | [search](../search/SKILL.md) |
+| A written plan to check before launch | [critic](../../critic/SKILL.md) |
+| One answer to an open question ("how would you do X") | [think](think.md) |
+| A call that turns on money or the user's numbers | [partner](../SKILL.md) |
+| A fact, a price, "what exists for X" | [search](../../search/SKILL.md) |
 
-Hand over in one line. Idea calls [search](../search/SKILL.md) Quick for a fact the pick rests
-on, [youtube](../youtube/SKILL.md) for a link, [asking](../asking/SKILL.md) short once when the
+Hand over in one line. Idea calls [search](../../search/SKILL.md) Quick for a fact the pick rests
+on, [youtube](../../search/references/youtube.md) for a link, [asking](../../asking/SKILL.md) short once when the
 goal is ambiguous in a way that would change the approaches.
 
 ## Short mode
 
-[partner](../partner/SKILL.md), [search](../search/SKILL.md) and [prompt](../prompt/SKILL.md)
+[partner](../SKILL.md), [search](../../search/SKILL.md) and [prompt](../../prompt/SKILL.md)
 call idea once per question when 3+ options on the table share one mechanism. Then: heading
 `Idea · short`, both passes inline, the best and two alternatives one line each, control back
 to the caller. No plan comparison, no offer, no Needt write. Idea is a leaf: it never calls
@@ -60,7 +55,7 @@ then `Goal: …` in one line, before any sub-agent starts.
 | **Inline** | `budget: pro`, `other`, `agents: no`, short mode | both passes here, the Generator's list fixed before the context is used (weaker independence); Normal offered in one line |
 | **Normal** | `agents: yes` with `budget: max`, `team`, `ultra` or `unknown` | sub-agents as below; two minds are this skill's design, so `unknown` runs them |
 
-Read [minds](references/minds.md) before briefing. Independence lives in the briefs.
+Read [minds](ideas-minds.md) before briefing. Independence lives in the briefs.
 
 - **A · Generator** gets the goal, real constraints and assets. Never the plan, the user's
   wording or preferences. Returns 3–5 approaches that differ in mechanism, at least one
@@ -103,21 +98,21 @@ excluding what was shown.
 
 ## 6. Land only on a pick
 
-Nothing goes into Needt before the user picks. On a pick, through [needt](../needt/SKILL.md):
+Nothing goes into Needt before the user picks. On a pick, through [needt](../../needt/SKILL.md):
 `needt_create_idea` (no date; a short title; notes with the approach, why, first step, the
 test and the Breaker's note; `projectId` when known). "Start now" → the first step as a task
-instead; a route that spans sessions → [roadmap](../roadmap/SKILL.md). The pick was already
+instead; a route that spans sessions → [roadmap](../../needt/references/roadmap.md). The pick was already
 attacked here, so critic does not run on it again. No connector or a failed call → a block
 to paste, said once. Never "saved" without a successful call.
 
 ## Memory
 
 A taste correction ("too safe", "never paid ads") is saved per
-[memory](../needt/references/memory.md) as a `preference`, reported in one line.
+[memory](../../needt/references/memory.md) as a `preference`, reported in one line.
 
 ## Widgets
 
-With `widgets: yes` (per [widgets](../setup/references/widgets.md)): one card per approach,
+With `widgets: yes` (per [widgets](../../needt/references/widgets.md)): one card per approach,
 the best marked, buttons `Pick <n>`, `Go deeper`, through `sendPrompt`. The heading, goal and
 Keep lines stay text.
 

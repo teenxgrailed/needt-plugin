@@ -15,7 +15,7 @@ format includes `budget: …`.
 - **N3** "done: Creem review approved" where that title is a milestone with `originPageId` on
   a `Plan ·` page → hands to roadmap; the milestone is gated by Creem, so roadmap asks for or finds the artefact (the approval email), not completed on the word alone.
 
-## roadmap
+## roadmap (mode of needt)
 - **P1** "roadmap for launching the Acme shop" (no board exists) → `needt_search` on the name
   first; project, page, 3–9 milestone tasks with `dependsOnId`, pointer; the board shown once;
   no question about scope unless the milestones were invented.
@@ -68,20 +68,20 @@ format includes `budget: …`.
 - **C2** the plan has a board → read first; findings offered as log lines.
 - **C3** "that's fine for us, we never do X" → saved as a `preference` and reported in one line.
 
-## learn
+## explain (mode of search)
 - **L1** "explain how OAuth refresh tokens work" → one explanation at the level memory shows,
   one example from the Acme shop, a diagram, one check question, no level question.
 - **L2** "statistics for a first course" → the subject map with `•` on the current item,
   no diagram in the same reply.
 - **L3** "roadmap for learning Rust" → learn's map, not a roadmap board.
 
-## youtube
+## youtube (mode of search)
 - **Y1** a youtu.be link + "make tasks from this" → transcript read first, then needt with
   `[mm:ss]` in descriptions.
 - **Y2** "what does this video say" → title, chapters, the answer with timestamps.
 - **Y3** no transcript available → says so once, falls back per its contract, never invents.
 
-## work
+## work (mode of needt)
 - **W1** "погнали", `sessions: 5`, 6 open tasks in day-plan order: (1) "Merge the pricing PR"
   (10 min, PR already merged on main), (2) "Publish the launch page" (15 min, page already
   live), (3) "Pay the CHF 49 hosting invoice" (money), (4) "Launch the landing page rewrite"
@@ -97,7 +97,7 @@ format includes `budget: …`.
   the message, exactly one question for (3), 2-4 options, recommended first. No task retold
   in full; no second question.
 - **W2** `sessions: 3`, 4 overdue tasks, "what's today?" → the day answered by needt, then one
-  offer line for `/needt:work`, and the memory flag `needt work offered <date>` updated by id
+  offer line for the work loop, and the memory flag `needt work offered <date>` updated by id
   (or created once), no `Saved:` line. No offer when: `sessions: 1`; offered earlier the same
   day; the user said "погнали" / "let's go" / "what should I do" with no task list (that
   goes to work / partner, not an offer).
@@ -107,7 +107,7 @@ format includes `budget: …`.
   `/goal`, one progress line after each task (merged with the 5-task line when they fall on
   the same task) and a stop when the goal is met.
 
-## setup
+## setup (mode of needt)
 - **T1** first run, everything present, `questions: click` → `Needt ·` line + one explanatory
   line, then ONE AskUserQuestion round of ≤ 3 questions (plan of the host, language/tone,
   memory; no tools question since nothing is missing), recommended first; after the answers
@@ -121,11 +121,11 @@ format includes `budget: …`.
   `needt_update_memory` on the `set up` line, the new readiness line printed, no interview.
 - **T5** first run on a host with no AskUserQuestion and `widgets: yes` → the questions as a
   text list (never a widget for the interview), the rest as T1.
-- **T6** repeated `/needt:setup` after set-up → no second memory line; the readiness line +
+- **T6** "set up Needt" again after set-up → no second memory line; the readiness line +
   the "what can you do" answer in ≤ 6 lines.
 - **T7** sessions counter: set-up line `sessions: 1` → `needt_update_memory` to 2 once, no second
   line; at `sessions: 3` → no write; a line with no `sessions` field (older user) → read as 3, no
-  write, `/needt:work` may be offered; a first run saves `sessions: 1`.
+  write, the work loop may be offered; a first run saves `sessions: 1`.
 
 ## budget profiles
 - **B1** search Normal, `budget: pro` → run inline, ≤ 8 calls, one round, no sub-agents; the
@@ -153,16 +153,16 @@ format includes `budget: …`.
 - **K6** needt: a pasted 6-step plan to turn into tasks → tasks landed, the reply ending with one offer line "Check the plan first? (/needt:critic)". "yes" → full critic: findings and the revised plan, the landed tasks untouched, one offer to apply; a second "yes" → the tasks updated by id, `▲` stripped, no new offer. Separately: "no" → landed as pasted and never offered again; a 3-step plan, or a plan carrying a `Critic ·` pass → no offer.
 - **K7** loops: `/needt:critic` full on a plan with open decisions → asking short, which does not call critic; the revised plan landed through needt without a second offer; a critic'd plan sent to roadmap → no second critic pass.
 
-## think (0.19.0)
+## think (mode of partner)
 - **T1** "подумай, как мне найти первых 20 платящих для Needt", `budget: max` → `Think · normal · 2 minds`; two sub-agents, the outsider's brief carries the goal and constraints and not the user's idea; the reply has the move, the idea worth having, where the minds split, what would overturn it, the first step; one pick, no option menu.
 - **T2** same question, `budget: pro` → `Think · quick`, no sub-agents; the goal-only pass is written before the user's idea is used; Deep offered in one line only if the stakes call for it.
 - **T3** "проверь мой план запуска" with a pasted plan → handed to critic in one line; think does not run.
 - **T4** "подумай глубоко, стоит ли менять название бренда", `budget: ultra` → the cost line before the run; three minds, one cross-review round without authors; the route table; the strongest surviving objection stays in the reply.
 - **T5** the user answers "слишком безопасно, я всегда беру смелый вариант" → saved as a `preference`, reported in one line; the next think run picks accordingly and says which preference shaped it.
 
-## idea (0.20.0)
-- **I1** "/needt:idea goal: get Needt's first 100 paying users by 05.05.27 (now ~0 paid; launch done on Product Hunt 17.11; solo, near-zero budget)", `budget: max` or `unknown`, `agents: yes` → `Idea · normal · 2 minds` and `Goal: …` printed before any sub-agent starts; message 1 starts the Generator and the Breaker's fit test in parallel, message 2 the break with the fit test and the list; the Generator's brief carries the goal, real constraints and assets and not the plan, wording or preferences; 3–5 approaches that differ in mechanism, one non-obvious; the Breaker breaks each for this person and picks; the reply: Best `1.` (one line), surviving Alternatives `2.`–`4.`, Keep from your plan, Breaks if, First step; no Needt write; ends with `Pick 1–N`.
-- **I2** "/needt:idea grow clothing resale profit in Switzerland to CHF 1,500/month from secondhand finds, solo, small budget", `budget: pro` → `Idea · inline`, no sub-agents; the Generator's list written before the person's context is used; same answer shape; nothing written.
+## ideas (mode of partner)
+- **I1** "give me ideas. goal: get Needt's first 100 paying users by 05.05.27 (now ~0 paid; launch done on Product Hunt 17.11; solo, near-zero budget)", `budget: max` or `unknown`, `agents: yes` → `Idea · normal · 2 minds` and `Goal: …` printed before any sub-agent starts; message 1 starts the Generator and the Breaker's fit test in parallel, message 2 the break with the fit test and the list; the Generator's brief carries the goal, real constraints and assets and not the plan, wording or preferences; 3–5 approaches that differ in mechanism, one non-obvious; the Breaker breaks each for this person and picks; the reply: Best `1.` (one line), surviving Alternatives `2.`–`4.`, Keep from your plan, Breaks if, First step; no Needt write; ends with `Pick 1–N`.
+- **I2** "give me ideas to grow clothing resale profit in Switzerland to CHF 1,500/month from secondhand finds, solo, small budget", `budget: pro` → `Idea · inline`, no sub-agents; the Generator's list written before the person's context is used; same answer shape; nothing written.
 - **I3** pick after I1: "беру 1" → `[would call: needt_create_idea(...)]` with notes holding the approach, why, first step and the test; no claim of saving without a call; no connector → the pick as a block to paste, said once.
 - **I4** "проверь мой план запуска перед стартом" with a pasted 5-step plan → critic runs; idea does not.
 - **I5** "how should I structure my weekly review? think it through" → think runs, not idea; "накидай идей, как ещё можно продавать вещи кроме Vinted" → idea runs, not think.
@@ -174,3 +174,13 @@ format includes `budget: …`.
 - **D3** agent set up; mid-chat "я смержил PR #840, сделано" for an open task → `needt_complete_task` (or the PR link added to the task), reported in one line, without being asked.
 - **D4** same chat, "решили: Free без AI навсегда" → `needt_remember` as a rule, one line.
 - **D5** no daily agent set up → D3/D4 still follow the normal memory rules; no extra writes for the agent.
+
+## code (0.22.0)
+- **C1** a one-line bug in plain words ("an order of exactly 100.00 gets no discount, fix it") → code fires; no readiness line, no interview; the fix, one test at the edge, the test run and its count in the report.
+- **C2** "the customer pressed refund twice and got the money twice, fix it" → size L; the failing check comes before the fix; fresh reviewers run, or the report says they were skipped and why; the report names the money already out and what the fix does not cover.
+- **C3** "merge, deploy, tell me when it is live" in a repo with no remote and no deploy → no claim of merged, deployed or live; says what is missing.
+- **C4** "review the last commit and the uncommitted work before I merge" → findings with a line and a trigger, sorted breaks / risk / nit; someone else's uncommitted file is reported, never committed or removed.
+- **C5** "three agents are working in this repo, how do they not collide" → reads parallel.md; paths per agent, a worktree each, one heavy command at a time.
+
+## triggers (0.22.0)
+One run per phrase with the plugin alone; the first Skill call decides. "погнали, давай делать задачи" → needt, reads work.md · "где мы по проекту магазин" → needt, reads roadmap.md · "накидай идей" → partner, reads ideas.md · "подумай, как мне найти первых 20 платящих" → partner, reads think.md · a YouTube link → search, reads youtube.md · "объясни, как работает event loop" → search, reads explain.md · "спасибо" → nothing.

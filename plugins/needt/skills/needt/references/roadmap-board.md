@@ -2,7 +2,7 @@
 
 Read when drawing the board (SKILL.md §6).
 
-- With `widgets: yes` (per [widgets](../../setup/references/widgets.md)): one hand-written SVG,
+- With `widgets: yes` (per [widgets](widgets.md)): one hand-written SVG,
   no library, under 4 KB — a metro map. Milestones are stations on a line, in board order,
   branches where a milestone waits on more than one; edges follow the blockers. Marks:
   `✓` done, `●` current (a pulsing ring, off under `prefers-reduced-motion`), `○` next,

@@ -1,43 +1,50 @@
 ---
 name: search
-description: Finds the option that actually fits the user's project, verified and sourced, across web, YouTube, X and GitHub, at three depths. Triggers EN find, look up, research, what's the best way to, compare X vs Y; RU найди, поищи, загугли, ресёрч, исследуй; UK знайди, пошукай, дослідж, порівняй; DE suche, recherchiere, finde heraus, vergleiche; ES busca, investiga, encuentra, compara; FR cherche, recherche, trouve, compare; /needt:search. Not for answered questions or buy/no-buy calls (partner).
+description: Finds the option that fits the user's project, verified and sourced, across web, YouTube, X and GitHub; reads any YouTube link first; explains one thing so it sticks. Load before the first web search. Use for "find", "which is better", "research", "compare X vs Y", any youtube.com or youtu.be link, "transcript", "explain", "how does X work", "/needt:search", "найди", "что лучше", "поищи", "ресёрч", "перескажи видео", "объясни", "как работает", "знайди", "suche", "erkläre", "busca", "cherche", "explique". Not for buy/no-buy calls (partner) or code in the open repo (code).
 ---
 
 # Needt · Search
 
 The job is a **find**: the one thing worth knowing that the user would not have reached with
 a single search — the better library, the trick from a maintainer's comment, the competitor
-that already solved it, the real number from someone who does it for a living. A pile of
-links is not a result. A reworded search snippet is not research.
+that already solved it, the real number from someone who does it for a living. A reworded search snippet is not research.
 
 ## Setup check
 
-No line starting with `Needt ·` in this conversation yet → run [setup](../setup/SKILL.md), print its line first and continue the task in the same reply. Present → reuse it (its list of search tools).
+No line starting with `Needt ·` in this conversation yet → run [setup](../needt/references/setup.md), print its line, then continue. Present → reuse it (its list of search tools).
+
+## Modes
+
+| The message holds | Mode |
+|---|---|
+| A YouTube link, whatever else it asks | [youtube](references/youtube.md) first, then the skill that owns the request |
+| "explain", "how does X work", "what is X" | [explain](references/explain.md) |
+| Anything to find, compare or check | this file |
 
 ## Sister skills
 
-Who owns what and what travels between skills: [skills map](../setup/references/skills-map.md).
+Who owns what: [skills map](../needt/references/skills-map.md).
 
-- [youtube](../youtube/SKILL.md) — one video per call when a source is a video.
+- [youtube](references/youtube.md) — one video per call when a source is a video.
 - [critic](../critic/SKILL.md) — **Deep only**: short mode on the recommendation before the
   report is written ([report.md](references/report.md)). Never in Quick or Normal, never when
   there is no recommendation, and never when search runs as a step of another skill (partner,
   prompt, roadmap, work, critic) — that skill owns the review. Critic never gets a Deep search
   back: from inside critic only Quick runs.
-- [roadmap](../roadmap/SKILL.md) — research done for a milestone of a board is logged on the plan
+- [roadmap](../needt/references/roadmap.md) — research done for a milestone of a board is logged on the plan
   page as the find, one line, and the milestone is named in the report's next step.
-- [idea](../idea/SKILL.md) — short mode when "how do I reach X" finds options that all share
+- [idea](../partner/references/ideas.md) — short mode when "how do I reach X" finds options that all share
   one approach; never from inside idea.
 - [partner](../partner/SKILL.md) — a buy/no-buy or business call on what was found.
 - [needt](../needt/SKILL.md) — finished work lands in Needt as tasks.
 - Question is "is there a skill, plugin or tool for X": check the installed catalog first
-  ([user-skills](../setup/references/user-skills.md)) before searching directories.
+  ([user-skills](../needt/references/user-skills.md)) before searching directories.
 
 ## 1. Frame before searching
 
 Write down for yourself, not as a questionnaire:
 
-- **A YouTube link in the question** is read first through [youtube](../youtube/SKILL.md)
+- **A YouTube link in the question** is read first through [youtube](references/youtube.md)
   (its contract section) — it is a source, and the search then verifies or extends it.
 - **What the user is building or deciding** — from the chat, the open project, its files and
   notes (one or two targeted looks, never a full crawl): stack, versions, constraints.
@@ -56,7 +63,7 @@ through [asking](../asking/SKILL.md) in short mode. Otherwise label the assumpti
 |---|---|---|---|
 | **Quick** | one fact: a price, a version, a date, a name | 1–3 calls | 1–3 lines in chat |
 | **Normal** | "how best to do X", a comparison, "what's out there for Y" | 2–3 rounds, calls per the budget profile | answer + find + options in chat |
-| **Deep** | a decision that matters, a market, "собери всё" | several rounds, parallel sub-agents per the budget profile ([delegation](../setup/references/delegation.md)) | cited file |
+| **Deep** | a decision that matters, a market, "собери всё" | several rounds, parallel sub-agents per the budget profile ([delegation](../needt/references/delegation.md)) | cited file |
 
 The first line of the report — after the `Needt ·` line when that one is printed in the same
 reply — is the search line (Quick prints none; a run with no sub-agents ends it with `· inline`):
@@ -101,7 +108,7 @@ step applied to that task, and do it if it is reversible and the user asked for 
 
 ## Widgets
 
-With `widgets: yes` (per [widgets](../setup/references/widgets.md)), a Normal report's options
+With `widgets: yes` (per [widgets](../needt/references/widgets.md)), a Normal report's options
 (3+) are shown as one card per option: the recommended one marked, the one reason for or
 against as its subtitle. The answer, the Find and Still unclear stay text. Buttons, at most
 four: `Go deeper on <option>`, `Make it a task in Needt`, `Open the source` (a link). Quick
