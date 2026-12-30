@@ -7,14 +7,15 @@
 | Skill | Command | Purpose |
 |---|---|---|
 | Needt · Main | `/needt:needt` | Works your planner through the Needt connector: tasks, plans broken into tasks, today/next, reschedule, done, events, habits, pages, mail read into tasks, memory. Fires on its own on planner intents in EN/RU/UK/DE/ES/FR |
-| Partner | `/needt:partner` | Main skill #2: a partner in everything — plans, moves, ideas, decisions, money. Uses every other skill and every tool the host exposes, does the work instead of advising, lands it in Needt |
+| Partner | `/needt:partner` | Main skill #2: a partner in everything — plans, moves, decisions, money. Uses every other skill and every tool the host exposes, does the work instead of advising, lands it in Needt |
+| Idea | `/needt:idea` | Invents the route you did not think of: the goal from zero, ways that differ in mechanism, each one attacked before you see the pick; wide mode finds a proven niche, income or profession when there is no idea at all |
 | Prompt | `/needt:prompt` | Turns a rough wish into one prompt sized to the task, with ideas and Needt skill stages built in |
 | Search | `/needt:search` | Researcher that finds the non-obvious good option for your project — wide then narrow, mixed sources, verified, cited |
 | Asking | `/needt:asking` | Finishes your half-written thought, then clickable questions with one unasked-for idea each and the hole it sees in the plan; fires on ideas and trailing-off messages too |
 | Critic | `/needt:critic` | Reviews a plan before launch from scratch: Problem → Solution → Cost → Confidence, then the revised plan |
 | Code | `/needt:code` | Work in a repo from request to proven result: build, fix, review, clean up, ship, and parallel agents, with ceremony sized to the risk |
 
-The rarer jobs are modes, each a reference file read only when needed: work, roadmap and setup in `needt`; think and ideas in `partner`; YouTube and explain in `search`.
+The rarer jobs are modes, each a reference file read only when needed: work, roadmap and setup in `needt`; think in `partner`; wide in `idea`; YouTube and explain in `search`.
 
 Every skill looks for the `Needt ·` readiness line in the conversation first (it is reprinted only after the plan or memory changes). If it is
 missing, the skill runs the short setup check, prints the line and continues the task in the
@@ -92,6 +93,13 @@ publication or scheduled sends. No telemetry. Memory lives in your Needt account
 conversation without the connector); the plugin keeps no copy of its own. No business outcome is guaranteed; final decisions stay with the user.
 
 ## Changelog
+
+0.23.0 (2026-12-30)
+
+- `idea` is a skill of its own again (`/needt:idea`); in 0.22.0 it was a file inside partner and the command was gone. "give me ideas", "how else" and "накидай идей" go to it, partner keeps decisions and one-answer questions.
+- New wide mode for a direction instead of a variant: a new income, a profession, a niche, or no idea at all. The rules that decide (permits, tax, benefits) come first, four generators look through four different lenses, every route needs proof that someone already pays, and a fresh Breaker attacks the last five.
+- It offers itself when there is a goal and no route ("no idea how", "идей ноль"), and asking calls it when the answer to a route question is "no idea".
+- Your own idea is kept away from the generators, judged beside the others and gets its own line: holds, holds if, or out.
 
 0.22.0 (2026-12-21)
 

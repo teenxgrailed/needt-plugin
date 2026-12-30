@@ -4,12 +4,12 @@
 
 # Needt Plugin
 
-**Seven skills that make your AI sharper, one of them running your day inside Needt.**
+**Eight skills that make your AI sharper, one of them running your day inside Needt.**
 
-A business partner, a researcher, a plan critic, a grill-me, a prompt builder and a coding workflow, free.
+A business partner, an idea machine, a researcher, a plan critic, a grill-me, a prompt builder and a coding workflow, free.
 Plus `/needt`, which gives your AI your whole planner: tasks, calendar, habits, pages, mail and memory.
 
-[![Version](https://img.shields.io/badge/version-0.22.0-6E6AE8)](https://github.com/teenxgrailed/needt-plugin/releases)
+[![Version](https://img.shields.io/badge/version-0.23.0-6E6AE8)](https://github.com/teenxgrailed/needt-plugin/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-black)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-mcp.needt.app-6E6AE8)](https://needt.app/resources/mcp/)
 [![Works with](https://img.shields.io/badge/works%20with-Claude%20·%20Claude%20Code%20·%20Codex-black)](#install)
@@ -58,13 +58,14 @@ Then start a new chat and just talk — *"what's on today?"*, *"help me think ab
 |---|---|---|
 | **`/needt`** | Your planner in every chat. Adds, moves and finishes tasks, breaks plans into steps, reads your day across calendars, logs habits, writes pages, turns mail into tasks, remembers how you work. Starts on its own when you say *"add…"*, *"remind me…"*, *"what's today"*, *"move…"*, *"done"* — in English, Russian, Ukrainian, German, Spanish and French. | **Pro** |
 | **`/needt:partner`** | Business partner. Reads your real numbers from whatever your AI is connected to, finds the real question, picks the best of two or three moves, does the work and lands it in Needt. Calls the other skills itself. Money ends in a verdict: *take*, *take if X*, *walk*. | Free |
+| **`/needt:idea`** | The route you did not think of. Starts from the goal, not from your plan: one mind builds ways that differ in mechanism, another tries to break each one for you, and you get the pick with the cheapest test that could prove it wrong. No idea at all, or a new income or niche to find? Wide mode sends out four lenses and keeps only what someone already pays for. | Free |
 | **`/needt:search`** | Research that finds the good option, not the first one. Web, YouTube transcripts, X and GitHub, wide first then deep. Opens with the **Find** — the non-obvious thing — and dates every source. | Free |
 | **`/needt:prompt`** | A rough wish becomes one prompt of the right size, with stages that use the other skills — then one click: **Use prompt**, **Change something** or **Copy only**. | Free |
 | **`/needt:asking`** | Grill-me: clickable questions in rounds until nothing is assumed. A short mode the other skills use to clarify. | Free |
 | **`/needt:critic`** | Takes a plan apart before launch, gently: every finding is **problem → solution → cost → confidence**, then the fixed plan in full. | Free |
 | **`/needt:code`** | Work in your repo, from request to proven result. Sizes the ceremony to the risk, sees a bug fail before fixing it, reviews with fresh eyes, says *live* only when the live version matches, and keeps parallel agents off each other's files and off your machine's last gigabyte. | Free |
 
-Inside those seven, the rarer jobs are modes you reach by just asking:
+Inside those eight, the rarer jobs are modes you reach by just asking:
 
 | Say | Mode of |
 |---|---|
@@ -72,7 +73,6 @@ Inside those seven, the rarer jobs are modes you reach by just asking:
 | *"roadmap for…"*, *"where are we"*, *"handoff"* — a project board that survives sessions | `/needt` |
 | *"set up Needt"* — first-run interview and the `Needt ·` readiness line | `/needt` |
 | *"think it through"* — two independent minds, one answer | `/needt:partner` |
-| *"give me ideas"*, *"how else"* — routes built from zero, the pick attacked | `/needt:partner` |
 | any YouTube link — read first, with timestamps | `/needt:search` |
 | *"explain…"* — the mechanism, an example from your world, one check question | `/needt:search` |
 

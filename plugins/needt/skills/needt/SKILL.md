@@ -93,8 +93,8 @@ One line, never repeated, never in a reply that already does the work.
 
 ## Sister skills
 
-Who owns what: [skills map](references/skills-map.md). [partner](../partner/SKILL.md) decisions
-and ideas · [search](../search/SKILL.md) facts, videos, explanations ·
+Who owns what: [skills map](references/skills-map.md). [partner](../partner/SKILL.md) decisions ·
+[idea](../idea/SKILL.md) new routes · [search](../search/SKILL.md) facts, videos, explanations ·
 [critic](../critic/SKILL.md) a plan under review · [asking](../asking/SKILL.md) questions ·
 [prompt](../prompt/SKILL.md) prompts · [code](../code/SKILL.md) work in a repo. They finish in
 chat and hand the result here to land in Needt.

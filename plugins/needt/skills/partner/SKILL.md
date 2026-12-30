@@ -1,6 +1,6 @@
 ---
 name: partner
-description: Finds the better move and does the work. Decisions on executed numbers, open questions thought through by two independent minds, ideas built from zero. Load before answering "think", "think it through", "how do I get", "what's the move", "what next", "is it worth it", "give me ideas", "how else", "/needt:partner", "подумай", "как мне", "как лучше", "давай подумаем", "стоит ли брать", "посчитай", "накидай идей", "чи варто брати", "lohnt sich das", "vale la pena", "ça vaut le coup". Not for reviewing a finished plan (critic), a lookup (search), questions back (asking) or code (code).
+description: Finds the better move and does the work. Decisions on executed numbers, open questions thought through by two independent minds. Load before answering "think", "think it through", "how do I get", "what's the move", "what next", "is it worth it", "/needt:partner", "подумай", "как мне", "как лучше", "давай подумаем", "стоит ли брать", "посчитай", "чи варто брати", "lohnt sich das", "vale la pena", "ça vaut le coup". Not for several routes from zero (idea), reviewing a finished plan (critic), a lookup (search), questions back (asking) or code (code).
 ---
 
 # Needt · Partner
@@ -18,7 +18,7 @@ No line starting with `Needt ·` in this conversation yet → run [setup](../nee
 | The user wants | Mode |
 |---|---|
 | One answer to an open question: "how should I do X", "think it through" | [think](references/think.md) — two independent minds |
-| Several routes: "give me ideas", "how else" | [ideas](references/ideas.md) — generate from zero, then try to break the pick |
+| Several routes, or no route at all: "give me ideas", "how else" | [idea](../idea/SKILL.md), a skill of its own |
 | A decision, money, a plan, "what next" | this file |
 
 Read the mode's file first; it holds the full rules.
@@ -69,7 +69,7 @@ Call these inline; show the result, never "now I'll run X".
 | Facts from outside: prices, fees, competitors | [search](../search/SKILL.md) |
 | Several open decisions only the user can make | [asking](../asking/SKILL.md), short mode |
 | A plan of more than 3 moves or with stakes, before it is handed over | [critic](../critic/SKILL.md), short mode |
-| Every option on the table is one mechanism (more posts, more platforms, the user's idea restated) — run before step 3 picks | [ideas](references/ideas.md), short mode |
+| Every option on the table is one mechanism (more posts, more platforms, the user's idea restated) — run before step 3 picks | [idea](../idea/SKILL.md), short mode |
 | An agent, a bot or another product will execute the work | [prompt](../prompt/SKILL.md) |
 | The work is in a repo | [code](../code/SKILL.md) |
 | Tasks, events, pages, habits | [needt](../needt/SKILL.md) |
