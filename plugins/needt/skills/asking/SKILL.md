@@ -22,6 +22,7 @@ Who owns what: [skills map](../needt/references/skills-map.md).
 - [critic](../critic/SKILL.md) — a finished plan to review; critic sends its open decisions here in short mode. Asking never calls or offers critic; a round run from inside critic ends the chain.
 - [roadmap](../needt/references/roadmap.md) — a full interview on a project with a board starts from the board; the decisions become milestones or `Decide: …` milestones there.
 - [partner](../partner/SKILL.md) — a buy / no-buy or money call that needs executed numbers.
+- [idea](../idea/SKILL.md) — "no idea" on which route: short mode, its routes become the options.
 - [needt](../needt/SKILL.md) — finished work lands in Needt as tasks.
 
 ## When it starts
@@ -56,8 +57,7 @@ it. The **frontier** is every decision whose prerequisites are settled — the q
 ask now without guessing at answers you have not heard. Ask the frontier as one round, wait.
 
 Budget: two rounds, then the decisions list; a third round only when the user says to go on.
-Several questions that are one question applied to several items become one question with
-the items as options or a short table.
+One question about several items takes the items as options.
 
 ## 3. Every question
 
@@ -109,8 +109,7 @@ Finding **facts** is your job, never the user's: files, notes, connected tools, 
 than a couple of calls → a Sonnet sub-agent per [delegation](../needt/references/delegation.md).
 Never turn a lookup into a question; a running lookup only holds the questions downstream of
 it. A YouTube link is read through [youtube](../search/references/youtube.md) first. The **decisions** are the user's.
-Decisions already recorded as settled are not reopened unless a new fact breaks them; say so
-once if it does.
+Settled decisions stay closed unless a new fact breaks them; say so once.
 
 ## Done
 

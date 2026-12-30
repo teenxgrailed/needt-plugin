@@ -22,7 +22,7 @@ and say so in one line:
 | A fact, a price, "what exists for X" | [search](../../search/SKILL.md) |
 | The user wants to be questioned until nothing is assumed | [asking](../../asking/SKILL.md) |
 | A subject to understand | [learn](../../search/references/explain.md) |
-| Ideas: several other routes to a goal, "how else" | [idea](ideas.md) |
+| Ideas: several other routes to a goal, "how else" | [idea](../../idea/SKILL.md) |
 
 Think calls [search](../../search/SKILL.md) in Quick mode for a fact an answer rests on,
 [youtube](../../search/references/youtube.md) for a link in the question, and [asking](../../asking/SKILL.md)

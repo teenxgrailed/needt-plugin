@@ -1,6 +1,6 @@
 # Skills map — who does what, who calls whom
 
-Shared by every Needt skill. Seven skills; the rarer jobs are modes, each a reference file
+Shared by every Needt skill. Eight skills; the rarer jobs are modes, each a reference file
 of the skill that owns it. One owner per request; the others hand over instead of doing a
 lighter version. Handing over means running the owner's rules from its file, in the same
 reply, and continuing with its result.
@@ -15,7 +15,7 @@ reply, and continuing with its result.
 | Setup, "what can you do", the daily agent and why it is yellow | **needt** | [setup](setup.md), [daily-agent](daily-agent.md) |
 | A business or project decision, money, "what next" with no task list | **partner** | — |
 | One answer to an open question with no plan yet: "how should I do X" | **partner** | [think](../../partner/references/think.md) |
-| Several different routes: "give me ideas", "how else" | **partner** | [ideas](../../partner/references/ideas.md) |
+| Several different routes, "how else", or no route at all; a new niche, income or profession | **idea** | [wide](../../idea/references/wide.md) |
 | Facts, options, a price, a version, "how do people do X" | **search** | — |
 | What a YouTube video says; any YouTube link, before anything else | **search** | [youtube](../../search/references/youtube.md) |
 | Understanding one thing, or a map of a subject | **search** | [explain](../../search/references/explain.md) |
@@ -39,8 +39,8 @@ reply, and continuing with its result.
 | search → critic (short) | Deep only, a request the user made to search itself | the recommendation; back come ≤3 findings, above `In short` |
 | needt → critic | the user pastes 4+ steps to turn into tasks: one-line offer, once | nothing until yes; the landed tasks change only on a second yes |
 | critic → roadmap | the reviewed plan has a board | findings as `add` / `defer` / `reprioritize` log lines |
-| partner / search / prompt → ideas (short) | every option on the table shares one approach | the goal and constraints; back come the best and two alternatives |
-| ideas → needt | only after the user picks | the pick as a Needt idea; its first step as a task on "start now" |
+| partner / search / prompt / asking → idea (short) | every option on the table shares one approach, or the user has none | the goal and constraints; back come the best and two alternatives |
+| idea → needt | only after the user picks | the pick as a Needt idea; its first step as a task on "start now" |
 | work → any | a task is a lookup, a decision, code, or needs one answer | the task's gist; back come evidence, verdict or the answer |
 | roadmap → prompt / code | a milestone is executed by another agent / here in the repo | the milestone and its evidence rule |
 | code → needt | the work closes a task, or leaves a real follow-up | the task id and the proof (merged PR, commit on the main branch, live version) |
@@ -65,7 +65,7 @@ what Needt owns.
   one whose review was offered and not accepted, is not reviewed again when it moves on. Called
   by another skill, critic runs short: `Critic · short · N findings`, ≤3 one-line findings, the
   caller's revised artifact with `▲`.
-- **Ideas is a leaf**: it calls only youtube, search Quick, asking short, needt and roadmap; as
+- **Idea is a leaf**: it calls only youtube, search Quick, asking short, needt and roadmap; as
   a step of another skill it runs once per question, short. Its pick is not run through critic.
 - Memory lines read at setup are standing instructions for every skill ([memory](memory.md)).
 - One widget per reply, owned by the skill that answers ([widgets](widgets.md)).

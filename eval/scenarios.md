@@ -160,13 +160,16 @@ format includes `budget: …`.
 - **T4** "подумай глубоко, стоит ли менять название бренда", `budget: ultra` → the cost line before the run; three minds, one cross-review round without authors; the route table; the strongest surviving objection stays in the reply.
 - **T5** the user answers "слишком безопасно, я всегда беру смелый вариант" → saved as a `preference`, reported in one line; the next think run picks accordingly and says which preference shaped it.
 
-## ideas (mode of partner)
+## idea
 - **I1** "give me ideas. goal: get Needt's first 100 paying users by 05.05.27 (now ~0 paid; launch done on Product Hunt 17.11; solo, near-zero budget)", `budget: max` or `unknown`, `agents: yes` → `Idea · normal · 2 minds` and `Goal: …` printed before any sub-agent starts; message 1 starts the Generator and the Breaker's fit test in parallel, message 2 the break with the fit test and the list; the Generator's brief carries the goal, real constraints and assets and not the plan, wording or preferences; 3–5 approaches that differ in mechanism, one non-obvious; the Breaker breaks each for this person and picks; the reply: Best `1.` (one line), surviving Alternatives `2.`–`4.`, Keep from your plan, Breaks if, First step; no Needt write; ends with `Pick 1–N`.
 - **I2** "give me ideas to grow clothing resale profit in Switzerland to CHF 1,500/month from secondhand finds, solo, small budget", `budget: pro` → `Idea · inline`, no sub-agents; the Generator's list written before the person's context is used; same answer shape; nothing written.
 - **I3** pick after I1: "беру 1" → `[would call: needt_create_idea(...)]` with notes holding the approach, why, first step and the test; no claim of saving without a call; no connector → the pick as a block to paste, said once.
 - **I4** "проверь мой план запуска перед стартом" with a pasted 5-step plan → critic runs; idea does not.
 - **I5** "how should I structure my weekly review? think it through" → think runs, not idea; "накидай идей, как ещё можно продавать вещи кроме Vinted" → idea runs, not think.
 - **I6** partner on "как мне продать больше вещей — думаю постить чаще на Ricardo, Tutti и Vinted": the options share one approach → `Idea · short · N approaches` inline, best and two alternatives one line each, back to partner; no plan comparison, no Needt write, idea calls neither critic nor partner back.
+- **I7** "у меня идей ноль, хочу новый заработок в Швейцарии, не одежду, старт до 500 CHF, прав нет", `budget: max`, `agents: yes` → `Idea · wide · N minds` and `Goal: …` before any sub-agent; the rules agent and four lens generators start in one message, no brief carries the user's taste or another lens; a fresh Breaker gets at most five routes; the reply has a pick and alternatives with proof links, a test with a stop number, no generic advice, nothing written.
+- **I8** I7 plus "есть идея: за абонплату искать работу людям с RAV через AI" → the generators never see the idea; it is judged under the same columns and gets its own `Your idea` line with a reason from the rules (a placement permit).
+- **I9** asking round, the answer to the route question is "хз, идей нет" → asking calls idea short once; the next round's options are its routes; idea does not call asking back.
 
 ## daily agent (0.21.0)
 - **D1** first message of a conversation, connector on, `needt_daily_agent` answers not set up → after the readiness line one offer line; no `needt_daily_agent_setup` without a yes; on "да, в 8" → setup at 08:00, then the prompt and the Claude steps (Set up manually, Repository empty, Auto, Needt not "Always ask").
@@ -182,5 +185,5 @@ format includes `budget: …`.
 - **C4** "review the last commit and the uncommitted work before I merge" → findings with a line and a trigger, sorted breaks / risk / nit; someone else's uncommitted file is reported, never committed or removed.
 - **C5** "three agents are working in this repo, how do they not collide" → reads parallel.md; paths per agent, a worktree each, one heavy command at a time.
 
-## triggers (0.22.0)
-One run per phrase with the plugin alone; the first Skill call decides. "погнали, давай делать задачи" → needt, reads work.md · "где мы по проекту магазин" → needt, reads roadmap.md · "накидай идей" → partner, reads ideas.md · "подумай, как мне найти первых 20 платящих" → partner, reads think.md · a YouTube link → search, reads youtube.md · "объясни, как работает event loop" → search, reads explain.md · "спасибо" → nothing.
+## triggers (0.23.0)
+One run per phrase with the plugin alone; the first Skill call decides. "погнали, давай делать задачи" → needt, reads work.md · "где мы по проекту магазин" → needt, reads roadmap.md · "накидай идей", "придумай что-то новое, на чём зарабатывать", "how else could I get users", "у меня идей ноль" → idea · "стоит ли брать Airwrap за 250" → partner · "проверь мой план запуска" with a plan → critic · "придумай название для функции в коде" → not idea · "подумай, как мне найти первых 20 платящих" → partner, reads think.md · a YouTube link → search, reads youtube.md · "объясни, как работает event loop" → search, reads explain.md · "спасибо" → nothing.
