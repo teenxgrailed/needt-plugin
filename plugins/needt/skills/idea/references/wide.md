@@ -59,6 +59,6 @@ this person quits. Then the pick.
 ## 5. Answer
 
 SKILL.md §5, starting with the `Needt ·` line when this conversation has none, with three
-additions: the baseline in half a line, a proof link on every route, and a test of demand that costs less than the start, with the number at which to stop. `Not verified` names
-any figure without a source. The long table goes to a file or a Needt page on request, not
-into the chat.
+additions: the baseline in half a line, a proof link on every route, and a test of demand that
+costs less than the start, with the number at which to stop. `Not verified` names any figure
+without a source. The long table goes to a file or a Needt page on request, not into the chat.
