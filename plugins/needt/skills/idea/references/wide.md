@@ -4,8 +4,14 @@ Read when the depth is Wide: the user needs a direction, not a variant, and has 
 only a weak one. Same order and same answer as SKILL.md; this file replaces its two-minds step.
 
 Runs on `budget: max`, `team` or `ultra` with `agents: yes`. Otherwise walk the four lenses
-inline one after another, at most 8 lookups in total, and offer the full run in one line. Say
-before the start that it takes several minutes.
+inline one after another, at most 8 lookups in total, and offer the full run in one line. The
+heading, the `Goal:` line and "this takes several minutes" are printed before the first agent
+starts.
+
+**The baseline is not an idea.** What the user already does or has planned (their job search,
+the current project, a course under way) goes into every brief as the baseline and never comes
+back as a route. A near deadline does not shrink the search to it either: look for a route that
+brings something soon **and** one that can grow, and say which is which.
 
 ## 1. The rules that decide
 
@@ -52,7 +58,7 @@ this person quits. Then the pick.
 
 ## 5. Answer
 
-SKILL.md §5, with two additions: every route shown carries its proof link, and a test of
-demand that costs less than the start, with the number at which to stop. `Not verified` names
+SKILL.md §5, starting with the `Needt ·` line when this conversation has none, with three
+additions: the baseline in half a line, a proof link on every route, and a test of demand that costs less than the start, with the number at which to stop. `Not verified` names
 any figure without a source. The long table goes to a file or a Needt page on request, not
 into the chat.

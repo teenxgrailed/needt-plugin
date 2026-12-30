@@ -32,7 +32,8 @@ Read the mode's file first; it holds the full rules.
    user authorizes them. Old notes are history, not current balances, demand or status.
    Found nothing → one line.
 2. **Name the real question.** Often not the one asked. Say it in one line when it differs.
-3. **Find the better move.** 2–3 options, compared by evidence, upside, cash, effort, existing
+3. **Find the better move.** The user's options all do one thing (post more)
+   → load [idea](../idea/SKILL.md) first and print its `Idea · short` block. 2–3 options, compared by evidence, upside, cash, effort, existing
    assets, access to customers and reversibility. Pick one, say why in one line; the others
    get a line each. Explain the mechanism: who wants it, why they would care or pay.
 4. **Do the work**, pulling in skills and tools as needed.
@@ -69,7 +70,7 @@ Call these inline; show the result, never "now I'll run X".
 | Facts from outside: prices, fees, competitors | [search](../search/SKILL.md) |
 | Several open decisions only the user can make | [asking](../asking/SKILL.md), short mode |
 | A plan of more than 3 moves or with stakes, before it is handed over | [critic](../critic/SKILL.md), short mode |
-| Every option on the table is one mechanism (more posts, more platforms, the user's idea restated) — run before step 3 picks | [idea](../idea/SKILL.md), short mode |
+| Every option is one mechanism (step 3), or the user has none | [idea](../idea/SKILL.md), short mode |
 | An agent, a bot or another product will execute the work | [prompt](../prompt/SKILL.md) |
 | The work is in a repo | [code](../code/SKILL.md) |
 | Tasks, events, pages, habits | [needt](../needt/SKILL.md) |
