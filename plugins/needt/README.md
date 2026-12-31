@@ -21,7 +21,7 @@ Every skill looks for the `Needt ·` readiness line in the conversation first (i
 missing, the skill runs the short setup check, prints the line and continues the task in the
 same reply — setup never blocks work.
 
-The plugin is included with the Needt subscription and works in any language: fixed markers
+The plugin is free (MIT) and works in any language: fixed markers
 such as `Needt ·` and `Search ·` stay as they are, everything else follows the user's language.
 
 The main skill acts on its own on anything reversible (create, move, complete, schedule);
@@ -93,6 +93,11 @@ publication or scheduled sends. No telemetry. Memory lives in your Needt account
 conversation without the connector); the plugin keeps no copy of its own. No business outcome is guaranteed; final decisions stay with the user.
 
 ## Changelog
+
+0.23.1 (2026-12-31)
+
+- Fixed: setup, onboarding and the docs said the Needt connector needs Needt Pro. It works on every plan, Free included.
+- The connector address is written out in setup, so nobody has to look for it in the app.
 
 0.23.0 (2026-12-30)
 

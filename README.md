@@ -4,42 +4,53 @@
 
 # Needt Plugin
 
-**Eight skills that make your AI sharper, one of them running your day inside Needt.**
+**Eight skills for Claude, Claude Code and Codex. Seven work without an account.**
 
-A business partner, an idea machine, a researcher, a plan critic, a grill-me, a prompt builder and a coding workflow, free.
-Plus `/needt`, which gives your AI your whole planner: tasks, calendar, habits, pages, mail and memory.
+Paste a plan and get it back with the holes fixed. Ask for ideas, research, a better prompt or a code review.
+The eighth, `/needt`, connects your AI to the [Needt](https://needt.app) planner: tasks, calendar, habits and pages.
 
-[![Version](https://img.shields.io/badge/version-0.23.0-6E6AE8)](https://github.com/teenxgrailed/needt-plugin/releases)
+[![Version](https://img.shields.io/badge/version-0.23.1-6E6AE8)](https://github.com/teenxgrailed/needt-plugin/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-black)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-mcp.needt.app-6E6AE8)](https://needt.app/resources/mcp/)
 [![Works with](https://img.shields.io/badge/works%20with-Claude%20·%20Claude%20Code%20·%20Codex-black)](#install)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.teenxgrailed%2Fneedt-black)](https://registry.modelcontextprotocol.io/v0/servers?search=needt)
 [![Featured on Plug and Ship](https://plugandship.dev/badge/needt.svg)](https://plugandship.dev/p/needt)
 
-[Install](#install) · [Skills](#the-skills) · [How it works](#how-it-works) · [Privacy](#privacy) · [needt.app](https://needt.app/plugin/)
+[Try it](#try-it) · [Install](#install) · [Skills](#the-skills) · [How it works](#how-it-works) · [Privacy](#privacy) · [needt.app](https://needt.app/plugin/)
 
 </div>
 
 ---
 
-<p align="center">
-  <img src="assets/screens/app-home.webp" width="19%" alt="Needt home">
-  <img src="assets/screens/app-tasks.webp" width="19%" alt="Needt tasks">
-  <img src="assets/screens/app-calendar.webp" width="19%" alt="Needt calendar">
-  <img src="assets/screens/app-habits.webp" width="19%" alt="Needt habits">
-  <img src="assets/screens/app-mail.webp" width="19%" alt="Needt mail">
-</p>
-<p align="center"><sub>Real Needt screens. <code>/needt</code> calls Needt's own tools over MCP — the same ones the app uses.</sub></p>
-
-## Install
-
-**Claude Code** — one line:
+## Try it
 
 ```sh
 claude plugin marketplace add teenxgrailed/needt-plugin && claude plugin install needt@needt
 ```
 
-(or inside Claude Code: `/plugin install needt --marketplace teenxgrailed/needt-plugin`; update later with `claude plugin update needt@needt`)
+Start a new Claude Code chat and paste a plan you are about to act on:
+
+> Critique this plan before I launch: I sell a $29 Notion template for freelance designers. Plan: 1) post it on Product Hunt on Saturday, 2) email my 140 subscribers the same morning with a 50% launch discount, 3) if I get 20 sales, build a second template the week after. Keep the reply short.
+
+Part of the reply (a real run on 31 December 2026 with Claude Sonnet, no Needt account; the business is invented):
+
+> **1. Holiday launch**
+> - **Problem:** this Saturday is January 2, so your one launch email lands on a holiday weekend.
+> - **Solution:** send it Tuesday, January 12.
+> - **Cost:** 10 days' wait.
+> - **Confidence:** medium (judgment about inbox attention).
+>
+> **2. 20 sales is a very high bar**
+> - **Problem:** it means 14% of your list buying if Product Hunt adds nothing. At 2–5% you'd get 3–7 sales.
+> - **Solution:** continue at 7 or more sales in 7 days. Below that, talk to 5 designers before building anything.
+> - **Cost:** a few hours if you miss.
+> - **Confidence:** guess (the conversion range is a rule of thumb).
+
+It found two more problems and ended with the whole plan rewritten. The first reply in a chat also starts with a one-line check of the tools it can use.
+
+## Install
+
+**Claude Code** — the line above, or inside Claude Code: `/plugin install needt --marketplace teenxgrailed/needt-plugin`. Update later with `claude plugin update needt@needt`.
 
 **Claude** (web, Desktop) — [download `needt.plugin`](https://github.com/teenxgrailed/needt-plugin/releases/latest/download/needt.plugin), then **Customize → Plugins → Add → Upload plugin**.
 
@@ -56,7 +67,7 @@ Then start a new chat and just talk — *"what's on today?"*, *"help me think ab
 
 | Skill | What it does | |
 |---|---|---|
-| **`/needt`** | Your planner in every chat. Adds, moves and finishes tasks, breaks plans into steps, reads your day across calendars, logs habits, writes pages, turns mail into tasks, remembers how you work. Starts on its own when you say *"add…"*, *"remind me…"*, *"what's today"*, *"move…"*, *"done"* — in English, Russian, Ukrainian, German, Spanish and French. | **Pro** |
+| **`/needt`** | Your planner in every chat. Adds, moves and finishes tasks, breaks plans into steps, reads your day across calendars, logs habits, writes pages, turns mail into tasks, remembers how you work. Starts on its own when you say *"add…"*, *"remind me…"*, *"what's today"*, *"move…"*, *"done"* — in English, Russian, Ukrainian, German, Spanish and French. | Free, needs an account |
 | **`/needt:partner`** | Business partner. Reads your real numbers from whatever your AI is connected to, finds the real question, picks the best of two or three moves, does the work and lands it in Needt. Calls the other skills itself. Money ends in a verdict: *take*, *take if X*, *walk*. | Free |
 | **`/needt:idea`** | The route you did not think of. Starts from the goal, not from your plan: one mind builds ways that differ in mechanism, another tries to break each one for you, and you get the pick with the cheapest test that could prove it wrong. No idea at all, or a new income or niche to find? Wide mode sends out four lenses and keeps only what someone already pays for. | Free |
 | **`/needt:search`** | Research that finds the good option, not the first one. Web, YouTube transcripts, X and GitHub, wide first then deep. Opens with the **Find** — the non-obvious thing — and dates every source. | Free |
@@ -76,7 +87,16 @@ Inside those eight, the rarer jobs are modes you reach by just asking:
 | any YouTube link — read first, with timestamps | `/needt:search` |
 | *"explain…"* — the mechanism, an example from your world, one check question | `/needt:search` |
 
-`/needt` and its modes need a [Needt Pro](https://needt.app/pricing/) account — it connects to your planner over MCP. Every other skill works without an account.
+`/needt` and its modes connect to your planner over MCP, so they need a Needt account. Every plan works, Free included: connect, read and write. [Free](https://needt.app/pricing/) has 15 auto-scheduled tasks a month, 1 calendar account and 3 active habits. The other seven skills work without an account.
+
+<p align="center">
+  <img src="assets/screens/app-home.webp" width="19%" alt="Needt home">
+  <img src="assets/screens/app-tasks.webp" width="19%" alt="Needt tasks">
+  <img src="assets/screens/app-calendar.webp" width="19%" alt="Needt calendar">
+  <img src="assets/screens/app-habits.webp" width="19%" alt="Needt habits">
+  <img src="assets/screens/app-mail.webp" width="19%" alt="Needt mail">
+</p>
+<p align="center"><sub>Real Needt screens. <code>/needt</code> calls Needt's own tools over MCP — the same ones the app uses.</sub></p>
 
 ## How it works
 

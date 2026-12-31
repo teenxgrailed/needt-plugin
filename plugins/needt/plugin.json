@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "needt",
-  "version": "0.23.0",
+  "version": "0.23.1",
   "description": "Your Needt planner in every chat, plus partner, idea, search, critic, asking, prompt and code skills, and memory that follows you.",
   "author": {
     "name": "Needt"

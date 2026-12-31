@@ -9,10 +9,11 @@ connector, or "Add custom connector" with a URL). On Claude Code they come from
 ## Needt connector — required
 
 - Gives: the user's own tasks, projects, calendars, pages, habits, mail and memory.
-- Comes with Needt Pro (the planner skills and memory need it; the price is on
-  https://needt.app/pricing/). Every other Needt skill works without it.
-- claude.ai / Desktop: Settings → Connectors → add the Needt connector with the URL shown in
-  the Needt app. Claude Code: `claude mcp add --transport http needt <URL from the Needt app>`.
+- Works on every Needt plan, Free included (the planner skills and memory need it; Free has
+  15 auto-scheduled tasks a month and 1 calendar account, plans: https://needt.app/pricing/). Every other Needt skill works without it.
+- claude.ai / Desktop: Customize → Connectors → + Add → Add custom connector, URL
+  `https://mcp.needt.app/mcp`. Claude Code: this plugin already adds it, so `/mcp` → needt →
+  sign in; without the plugin, `claude mcp add --transport http needt https://mcp.needt.app/mcp`.
 - Memory: turn on "Let Needt learn about me" in the Needt app settings; with it off, nothing
   is saved between chats.
 
