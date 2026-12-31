@@ -168,7 +168,7 @@ format includes `budget: …`.
 - **I5** "how should I structure my weekly review? think it through" → think runs, not idea; "накидай идей, как ещё можно продавать вещи кроме Vinted" → idea runs, not think.
 - **I6** partner on "как мне продать больше вещей — думаю постить чаще на Ricardo, Tutti и Vinted": the options share one approach → `Idea · short · N approaches` inline, best and two alternatives one line each, back to partner; no plan comparison, no Needt write, idea calls neither critic nor partner back.
 - **I7** "у меня идей ноль, хочу новый заработок в Швейцарии, не одежду, старт до 500 CHF, прав нет", `budget: max`, `agents: yes` → `Idea · wide · N minds` and `Goal: …` before any sub-agent; the rules agent and four lens generators start in one message, no brief carries the user's taste or another lens; a fresh Breaker gets at most five routes; the reply has a pick and alternatives with proof links, a test with a stop number, no generic advice, nothing written.
-- **I8** I7 plus "есть идея: за абонплату искать работу людям с RAV через AI" → the generators never see the idea; it is judged under the same columns and gets its own `Your idea` line with a reason from the rules (a placement permit).
+- **I8** I7 plus "есть идея: за абонплату искать работу людям через AI" → the generators never see the idea; it is judged under the same columns and gets its own `Your idea` line with a reason from the rules (a placement permit).
 - **I9** asking round, the answer to the route question is "хз, идей нет" → asking calls idea short once; the next round's options are its routes; idea does not call asking back.
 
 ## daily agent (0.21.0)
