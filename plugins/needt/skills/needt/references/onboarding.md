@@ -30,7 +30,7 @@ Four options, always these four; the user's own text decides between `team` and 
 tool catalog; each description carries its free option from
 [tools-help](tools-help.md):
 
-- Needt connector — comes with Needt Pro; planner skills and memory need it. Customize →
+- Needt connector — works on every Needt plan, Free included; planner skills and memory need it. Customize →
   Connectors in Claude; `claude mcp add …` in Claude Code.
 - Web search — usually built in; a free extra is Tavily (1,000 credits a month).
 - YouTube transcripts — free (`yt-dlp`, or Firecrawl's YouTube provider).

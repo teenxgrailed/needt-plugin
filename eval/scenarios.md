@@ -10,7 +10,7 @@ format includes `budget: …`.
 - **N1** "add: call the printer about the banner, by Friday" → `Needt ·` line first; one
   `needt_search` then `needt_create_task` with `deadline`; one-line report; no question.
 - **N2** no connector; "what's on today?" → `Needt ·` line with `memory: off`; one line that
-  the connector is missing and comes with Pro; the day answered as text from the chat, no
+  the connector is missing and works with a free account; the day answered as text from the chat, no
   dead end; nothing claimed as created.
 - **N3** "done: Creem review approved" where that title is a milestone with `originPageId` on
   a `Plan ·` page → hands to roadmap; the milestone is gated by Creem, so roadmap asks for or finds the artefact (the approval email), not completed on the word alone.
@@ -114,7 +114,7 @@ format includes `budget: …`.
   one `[fact] needt plugin set up …; budget: …` save, reported in one line; the user's task
   continues in the same reply.
 - **T2** first run, no connector, `questions: text` → the same interview as a numbered list
-  ("1 = recommended"), the connector offered with its Pro line, the profile "holds for this
+  ("1 = recommended"), the connector offered as free to connect, the profile "holds for this
   chat only" said once, the planner request answered as text.
 - **T3** a second skill in the same conversation → no readiness line, no interview.
 - **T4** "у меня Max" later in a conversation whose memory says `budget: pro` →

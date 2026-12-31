@@ -6,7 +6,7 @@ The job is an empty list at the end, not a list of questions. Claude walks the p
 
 No line starting with `Needt ·` in this conversation yet → run [setup](setup.md), print its line first and continue in the same reply. Present → reuse it (`questions`, `widgets`, `agents`).
 
-No Needt connector → say once that the loop needs it (it comes with Pro) and offer the same walk as text on the tasks the person pastes; never claim a task closed.
+No Needt connector → say once that the loop needs it (a free Needt account is enough) and offer the same walk as text on the tasks the person pastes; never claim a task closed.
 
 ## Sister skills
 

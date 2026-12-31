@@ -4,7 +4,7 @@ This extension connects Gemini CLI to Needt (https://needt.app), a planner for t
 
 ## Signing in
 
-The first time, run `/mcp auth needt`. A Needt window opens, you approve, and the tools appear. MCP is part of Needt Pro and Lifetime, and of the 14-day trial. You can revoke access any time in Needt: Settings → Data → Personal API.
+The first time, run `/mcp auth needt`. A Needt window opens, you approve, and the tools appear. MCP works on every Needt plan, Free included: connect, read and write. You can revoke access any time in Needt: Settings → Data → Personal API.
 
 ## How to use the tools
 
