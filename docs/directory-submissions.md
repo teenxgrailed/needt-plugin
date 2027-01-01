@@ -1,5 +1,7 @@
 # Directory submissions — texts and status (2026-11-03)
 
+> Out of date (checked 1 January 2027). Section 2 names nine skills and an old description; do not paste it. The plugin is not ready for the Claude directory: it saves memory on its own, uses the daily agent prompt and connects to `/mcp`, not to the connector that will be listed.
+
 ## 1. Official MCP Registry — `io.github.teenxgrailed/needt`
 
 `server.json` in the repo root. Publish: `mcp-publisher login github` (device code, account

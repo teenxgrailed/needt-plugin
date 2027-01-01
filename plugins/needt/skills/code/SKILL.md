@@ -1,6 +1,6 @@
 ---
 name: code
-description: Load before changing or reviewing any code in a repository, small edits included, even when the code is pasted inline. Takes work from request to proven result - build, fix, review, clean up, ship, coordinate parallel agents - sized to the risk. Use for "add", "build this", "fix this bug", "why does this fail", "review my code", "simplify", "ship it", "is it live", "/needt:code", "добавь", "сделай фичу", "почини", "почему падает", "проверь мой код", "упрости", "задеплой", "виправ", "behebe", "arregla", "corrige". Not for a prompt for another agent (prompt) or a business plan (critic).
+description: Takes work on the person's app, site or repository from request to proven result - build, fix, review, clean up, ship, coordinate parallel agents - sized to the risk. Use before changing or reviewing their code, small edits included - "add X to this app or repo", "fix this bug", "why does the build fail", "review my code", "ship it", "/needt:code", "добавь в приложение", "сделай фичу", "почини баг", "почему падает тест", "проверь мой код", "задеплой", "виправ баг", "behebe den Fehler", "arregla el bug", "corrige le bug". Not for a prompt for another agent (prompt) or a business plan (critic).
 ---
 
 # Needt · Code

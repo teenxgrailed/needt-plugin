@@ -26,7 +26,7 @@
       "interface": {
         "displayName": "Needt",
         "shortDescription": "Think together, write the right prompt, find the good stuff.",
-        "longDescription": "Needt works your planner from any chat: tasks, today, plans, habits, pages, memory that follows you. Partner thinks with you and prepares business work. Prompt turns a rough wish into one well-built prompt. Search finds the non-obvious good option, verified and sourced. Asking stress-tests a plan through clickable questions; Critic reviews it; Learn explains one thing so it sticks.",
+        "longDescription": "Needt works your planner from any chat: tasks, today, plans, habits, pages, memory that follows you. Partner thinks with you and prepares business work. Prompt turns a rough wish into one well-built prompt. Search finds the non-obvious good option, verified and sourced. Asking stress-tests an idea through clickable questions; Critic reviews a plan; Code takes work in a repository to a proven result.",
         "developerName": "Needt",
         "category": "Productivity",
         "defaultPrompt": [

@@ -145,7 +145,7 @@ assets/                        icon and screenshots
 
 ## Privacy
 
-The plugin is Markdown instructions, one small Python script for YouTube transcripts (runs only if `yt-dlp` is installed), and one MCP connection to `https://mcp.needt.app/mcp`. No hooks, no telemetry. Your assistant reads and writes your own Needt data through that server after you sign in with OAuth; nothing else is sent anywhere by the plugin.
+The plugin is Markdown instructions, one small Python script for YouTube transcripts (runs only if `yt-dlp` is installed), and one MCP connection to `https://mcp.needt.app/mcp`. No hooks, no telemetry. Your assistant reads and writes your own Needt data through that server after you sign in with OAuth. When you ask for research, it also opens public sites such as YouTube and GitHub: [the full list](plugins/needt/README.md#what-it-runs-sends-and-fetches).
 
 [Privacy policy](https://use.needt.app/privacy) · [Terms](https://use.needt.app/terms)
 
@@ -154,6 +154,6 @@ The plugin is Markdown instructions, one small Python script for YouTube transcr
 Questions and bugs: [open an issue](https://github.com/teenxgrailed/needt-plugin/issues) or write to hello@needt.app.
 Ideas for a skill, a better trigger phrase in your language, a sharper rule — pull requests are welcome. Run `claude plugin validate plugins/needt` before sending one.
 
-Changelog: [plugins/needt/README.md](plugins/needt/README.md#changelog).
+Changelog: [plugins/needt/CHANGELOG.md](plugins/needt/CHANGELOG.md).
 
 <div align="center"><sub>Made by <a href="https://needt.app">Needt</a> · MIT License</sub></div>

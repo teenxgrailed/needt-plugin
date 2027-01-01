@@ -1,6 +1,6 @@
 ---
 name: partner
-description: Finds the better move and does the work. Decisions on executed numbers, open questions thought through by two independent minds. Load before answering "think", "think it through", "how do I get", "what's the move", "what next", "is it worth it", "/needt:partner", "подумай", "как мне", "как лучше", "давай подумаем", "стоит ли брать", "посчитай", "чи варто брати", "lohnt sich das", "vale la pena", "ça vaut le coup". Not for several routes from zero (idea), reviewing a finished plan (critic), a lookup (search), questions back (asking) or code (code).
+description: Thinks a decision or open question about the person's own work, money or project through to the next move, on executed numbers, and does the work. Use when they ask what to do, if something is worth it, or how to reach their goal - "think this through with me", "how do I get customers", "next move for my shop", "is it worth buying", "/needt:partner", "подумай, как мне", "стоит ли брать", "чи варто брати", "lohnt sich das", "vale la pena", "ça vaut le coup". Not for several routes from zero (idea), a finished plan (critic), a lookup (search), plain arithmetic or code (code).
 ---
 
 # Needt · Partner

@@ -1,6 +1,6 @@
 ---
 name: asking
-description: Finishes your half-written thought ("I understood you as…"), then interviews you in rounds of clickable questions, recommended answer first, one unasked-for idea per question, and ends each round with the hole it sees in the plan. Offers itself on any idea, plan or trailing-off message, not only on "grill me", "stress-test this", "/needt:asking", "спроси меня", "задай вопросы", "прожарь", "допитай", "befrage mich", "pregúntame", "interroge-moi". Not for reviewing a finished plan (critic).
+description: Interviews the person about their own idea or plan in rounds of clickable questions, recommended answer first, one unasked-for idea per question, each round ending with the hole it sees. Use when they ask to be questioned, or bring a half-formed idea of their own to work out - "grill me", "ask me questions", "stress-test my idea", "/needt:asking", "спроси меня", "задай вопросы", "прожарь", "допитай", "befrage mich", "pregúntame", "interroge-moi". Not for reviewing a finished plan (critic).
 ---
 
 <!-- Adapted from mattpocock/skills (grill-me + grilling), MIT, (c) 2026 Matt Pocock -->
