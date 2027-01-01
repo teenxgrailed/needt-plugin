@@ -1,6 +1,6 @@
 ---
 name: search
-description: Finds the option that fits the user's project, verified and sourced, across web, YouTube, X and GitHub; reads any YouTube link first; explains one thing so it sticks. Load before the first web search. Use for "find", "which is better", "research", "compare X vs Y", any youtube.com or youtu.be link, "transcript", "explain", "how does X work", "/needt:search", "найди", "что лучше", "поищи", "ресёрч", "перескажи видео", "объясни", "как работает", "знайди", "suche", "erkläre", "busca", "cherche", "explique". Not for buy/no-buy calls (partner) or code in the open repo (code).
+description: Researches a question that needs current sources (web, YouTube, X, GitHub) and returns the option that fits the person's project, verified and linked; reads a YouTube link; explains a topic so it sticks. Use when the answer depends on sources, prices or versions - "research", "find the best", "compare X vs Y", any youtube.com or youtu.be link, "explain how X works so it sticks", "/needt:search", "найди лучший", "ресёрч", "перескажи видео", "объясни, как работает", "recherchiere", "investiga". Not for a one-line fact, buy/no-buy calls (partner) or code in the open repo (code).
 ---
 
 # Needt · Search

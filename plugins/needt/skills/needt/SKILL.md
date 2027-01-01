@@ -1,6 +1,6 @@
 ---
 name: needt
-description: Works the user's Needt planner (tasks, calendar, habits, pages, memory), walks open tasks together, keeps a project roadmap alive across sessions, sets the Needt plugin up. Fires on its own when anything belongs in a planner. Use for "add a task", "remind me", "what's today", "move it", "let's work", "roadmap", "where are we", "what's left", "handoff", "what can you do", "добавь задачу", "напомни", "что сегодня", "погнали", "роадмап", "где мы", "у меня Max", "нагадай", "erinnere mich", "recuérdame", "rappelle-moi", "/needt:needt". Not for research, decisions, code or plan review.
+description: Works the user's Needt planner (tasks, calendar, habits, pages), goes through open tasks together, keeps a project roadmap, sets the plugin up. Use when something should be added to, moved in or read from their planner, or they ask where their project stands - "add a task", "remind me to", "what's on today", "let's work", "roadmap", "where are we with", "handoff", "what can you do", "добавь задачу", "напомни", "что сегодня", "погнали", "роадмап", "у меня Max", "нагадай", "erinnere mich", "recuérdame", "rappelle-moi", "/needt:needt". Not for research, decisions, code or plan review.
 ---
 
 # Needt · Main

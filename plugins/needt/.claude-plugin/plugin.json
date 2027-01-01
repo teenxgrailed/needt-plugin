@@ -5,6 +5,10 @@
   "author": {
     "name": "Needt"
   },
+  "homepage": "https://needt.app/plugin/",
+  "repository": "https://github.com/teenxgrailed/needt-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://use.needt.app/privacy",
   "keywords": [
     "business",
     "partner",
