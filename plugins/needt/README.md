@@ -75,7 +75,7 @@ first run with free options and a link or one command for each.
 - **One MCP connection, bundled:** `https://mcp.needt.app/mcp`, the Needt planner. You sign in and
   approve it yourself; until then nothing is sent there. Through it the assistant reads and changes
   your own tasks, calendar, pages, habits, reminders and memory lines in Needt. If you allow mail, it
-  reads your messages and never sends any. As you chat, it saves preferences, decisions and finished
+  reads senders, subjects and short previews, never the full text, and sends nothing. As you chat, it saves preferences, decisions and finished
   work there without asking first; say "switch memory off" to stop it.
 - **One script, bundled:** `skills/search/scripts/transcript.py` runs the `yt-dlp` program on your
   machine, if you have it, to read a YouTube video you linked. It sends the video address to YouTube
